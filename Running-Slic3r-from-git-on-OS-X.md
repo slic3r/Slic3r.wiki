@@ -23,7 +23,7 @@ The default can be changed with: `defaults write com.apple.versioner.perl Versio
 
 ## Installing the Boost libraries
 
-If you have homebrew installed, use `brew install boost`. Otherwise you can use MacPorts or any other method you know.
+If you have homebrew installed, use `brew install boost --universal`. Otherwise you can use MacPorts or any other method you know.
 
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
