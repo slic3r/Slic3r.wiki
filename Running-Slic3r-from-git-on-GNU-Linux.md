@@ -31,6 +31,22 @@ sudo apt-get install curl
 -curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ````
 
+## Install Boost
+
+Install the following packages:
+
+```` bash
+sudo apt-get install libboost-thread-dev libboost-system-dev
+````
+
+If you're using Ubuntu 12.04 LTS you need newer Boost libraries than the ones provided by that distribution. Just do this:
+
+```` bash
+sudo add-apt-repository ppa:boost-latest/ppa
+sudo apt-get update
+sudo apt-get install libboost-thread1.55-dev libboost-system1.55-dev
+````
+
 ## Get Slic3r
 
 ```` bash
