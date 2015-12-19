@@ -66,8 +66,8 @@ CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
 Otherwise use these:
 
 ```` bash
-cpanm perl Build.PL
-cpanm perl Build.PL --gui
+perl Build.PL
+perl Build.PL --gui
 ````
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
