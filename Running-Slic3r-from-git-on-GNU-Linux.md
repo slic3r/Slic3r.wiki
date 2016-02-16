@@ -28,7 +28,7 @@ Otherwise, install cpanm this way:
 
 ```` bash
 sudo apt-get install curl
--curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
+curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ````
 
 ## Install Boost
