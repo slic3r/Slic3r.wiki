@@ -59,8 +59,8 @@ cd Slic3r
 If you're using perlbrew, use these commands:
 
 ```` bash
-CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL
-CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
+sudo CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL
+sudo CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
 ````
 
 Otherwise use these:
