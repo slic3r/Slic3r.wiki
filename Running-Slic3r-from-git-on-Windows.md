@@ -24,7 +24,7 @@ There are also several alternatives:
 
 ## Cloning the source
 Open a command prompt and move to the directory where you want to create a Slic3r working copy.
-Then issue this command: `git clone git://github.com/alexrj/Slic3r.git`
+Then issue this command: `git clone git://github.com/alexrj/Slic3r.git` or `git clone http://github.com/alexrj/Slic3r.git`
 It will create a `Slic3r` directory in the current position.
 
 # Installing a Perl for Windows
