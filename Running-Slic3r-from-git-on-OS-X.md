@@ -21,6 +21,18 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 The default can be changed with: `defaults write com.apple.versioner.perl Version 5.12`
 * Command Line Tools can be installed with: xcode-select --install
 
+### OSX 10.11 El Capitan
+
+Your build may fail in the last step (building GUI) on El Capitan with message similar to this:
+
+> Building and testing Alien-wxWidgets-0.67 ... FAIL  
+> ! Installing Alien::wxWidgets failed. See /Users/yourname/.cpanm/work/1464795363.4904/build.log for details.  
+> Retry with --force to force install it.  
+
+That means you should install wxMac first by running:
+
+    brew install wxmac
+
 ## Installing the Boost libraries
 
 If you have homebrew installed, use `brew install boost --universal`. Otherwise you can use MacPorts or any other method you know.
@@ -59,3 +71,5 @@ An easy way to update only your locally installed modules is to parse the output
 ## Troubleshooting
 * If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
 * If the build still fails, install the dependencies manually. This should fix issues with newer OS X versions.
+
+   
