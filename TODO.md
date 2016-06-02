@@ -16,6 +16,8 @@ See [this page](http://juerd.nl/site.plp/perlstyle) for a good and comprehensive
 
 * Auto-plating
 
-* GUI with preview
+* <strike>GUI with preview</strike>
 
 * Calibration wizard
+
+* Anything in the Github Issue tracker with the milestone "Pull Request or Bust".
