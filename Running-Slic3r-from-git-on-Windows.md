@@ -6,7 +6,7 @@ You need to get the source, install Perl, its dependencies to get Slic3r runs. T
 Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0 (or whatever your version is). Enter that directory from the prompt and type:
 
     bootstrap.bat mingw
-    b2 toolset=gcc
+    b2 toolset=gcc link=static runtime-link=static variant=release
 
 # Getting the Slic3r source
 The best way for getting the source is to install git so that you can stay up-to-date easily.
