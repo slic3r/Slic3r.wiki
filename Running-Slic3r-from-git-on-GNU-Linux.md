@@ -62,7 +62,7 @@ git checkout -b origin/stable
 
 Note: If you want to get master, run the following command:
 ```` bash
-git checkout -b origin/stable 
+git checkout -b origin/master 
 ````
 
 Hint: use git pull to update your copy if you've already cloned the repository.  <current_branch> is usually either `master` or `stable`.
