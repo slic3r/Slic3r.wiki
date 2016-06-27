@@ -2,6 +2,11 @@ The commands to install some of the packages are aimed at Debian/Ubuntu (apt-bas
 
 The following procedure has been tested on Ubuntu 14.04 LTS, for openSUSE 13.2 see below.
 
+## About Branches
+There's two major branches of Slic3r -- stable and master.
+* `stable` is mostly concerned with bugfixes, and should be suitable for everyone. It will not have the newest features in it (because they're less well-tested).
+* `master` is the newest code in the repository; it is the "bleeding edge". Use this if you don't mind running into some bugs, but want to play with new features and fixes.
+
 ## About perl
 Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl.
 
@@ -47,13 +52,23 @@ sudo apt-get update
 sudo apt-get install libboost-thread1.55-dev libboost-system1.55-dev
 ````
 
-## Get Slic3r
+## Get Slic3r (stable)
 
 ```` bash
 git clone https://github.com/alexrj/Slic3r.git
 cd Slic3r
+git checkout -b origin/stable 
 ````
 
+Note: If you want to get master, run the following command:
+```` bash
+git checkout -b origin/stable 
+````
+
+Hint: use git pull to update your copy if you've already cloned the repository.  <current_branch> is usually either `master` or `stable`.
+```` bash
+git pull origin <current_branch>
+````
 ## Install dependencies
 
 If you're using perlbrew, use these commands:
