@@ -97,6 +97,10 @@ Slic3r can now be run:
 
 ## Other Distributions
 
+### Debian 8 (Jessie)
+
+Use the fork https://github.com/lordofhyphens/Slic3r which is a patchset to produce a Debian package of current Slic3r.
+
 ### openSUSE 13.2
 
 ```` bash
