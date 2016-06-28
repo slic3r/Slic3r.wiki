@@ -101,6 +101,10 @@ Slic3r can now be run:
 
 Use the fork https://github.com/lordofhyphens/Slic3r which is a patchset to produce a Debian package of current Slic3r.
 
+Alternatively, install local::lib via
+`sudo apt-get install liblocal-lib-perl`
+eval $(perl -Mlocal::lib)
+
 ### openSUSE 13.2
 
 ```` bash
@@ -131,8 +135,9 @@ Run Slic3r
 ```` bash
 sudo yum install git curl gcc-c++ perl-Wx \
     perl-Module-Build perl-App-cpanminus perl-Moo
-sudo perl Build.PL
-sudo perl Build.PL --gui
+cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+perl Build.PL
+perl Build.PL --gui
 ````
 
 ### Fedora 18 package equivalents
