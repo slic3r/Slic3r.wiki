@@ -13,7 +13,11 @@
 * [[SVG export]]
 * [[Cooling]]
 * [[Automatic extra perimeters]]
-* [ZSH Completion of Slic3r command line parameters](https://github.com/alexrj/Slic3r/blob/master/utils/zsh/README.markdown)
+* [ZSH Completion of Slic3r command line parameters]
+* [[Writing Post processing scripts for Slic3r|Writing-post-processing-scripts]]
+* [[Adding new GUI/CLI Options|Code:-Adding-new-option-to-GUI-CLI]]
+
+(https://github.com/alexrj/Slic3r/blob/master/utils/zsh/README.markdown)
 * [[Multiple extruders]]
 
 * Using Slic3r development version from git
