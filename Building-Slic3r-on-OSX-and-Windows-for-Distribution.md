@@ -270,9 +270,7 @@ With a text editor; create a batch file called slic3r.bat and put it in the main
 
 To create a PAR archive of a GUI slic3r, execute
 ````
-pp -a C:\Strawberry\perl\bin\perl5.22.1.exe;perl5.22.1.exe -a C:\Strawberry\perl\bin\freeglut.dll;freeglut.dll
--a C:\Strawberry\perl\bin\perl522.dll;perl522.dll -a C:\Strawberry\perl\bin\libgcc_s_sjlj-1.dll;libgcc_s_sjlj-1.dll
--a C:\Strawberry\perl\bin\libstdc++-6.dll;libstdc++-6.dll -a C:\Strawberry\perl\bin\libwinpthread-1.dll;libwinpthread-1.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxbase30u_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_adv_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_core_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_gl_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_html_gcc_custom.dll -a ./utils;script/utils -a var;script/var -a slic3r.bat;slic3r.bat -e -p -x slic3r.pl --xargs --gui -o slic3r.par
+pp -a C:\Strawberry\perl\bin\perl5.22.1.exe;perl5.22.1.exe -a C:\Strawberry\perl\bin\freeglut.dll;freeglut.dll -a C:\Strawberry\perl\bin\perl522.dll;perl522.dll -a C:\Strawberry\perl\bin\libgcc_s_sjlj-1.dll;libgcc_s_sjlj-1.dll -a C:\Strawberry\perl\bin\libstdc++-6.dll;libstdc++-6.dll -a C:\Strawberry\perl\bin\libwinpthread-1.dll;libwinpthread-1.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxbase30u_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_adv_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_core_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_gl_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_html_gcc_custom.dll -a ./utils;script/utils -a var;script/var -a slic3r.bat;slic3r.bat -e -p -x slic3r.pl --xargs --gui -o slic3r.par
 ````
 and exercise the slic3r gui to load all modules.
 
