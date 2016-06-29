@@ -263,35 +263,24 @@ To create a PAR archive of a command line slic3r, execute
 `pp -e -p -x slic3r.pl --xargs cube.stl -o slic3r.par`
 and let the slic3r slice a cube.stl to load the dynamic modules.
 
+With a text editor; create a batch file called slic3r.bat and put it in the main directory, put the following in it:
+````
+@perl5.22.1.exe script/slic3r.pl
+````
+
 To create a PAR archive of a GUI slic3r, execute
-`pp -e -p -x slic3r.pl --xargs --gui -o slic3r.par`
+````
+pp -a C:\Strawberry\perl\bin\perl5.22.1.exe;perl5.22.1.exe -a C:\Strawberry\perl\bin\freeglut.dll;freeglut.dll
+-a C:\Strawberry\perl\bin\perl522.dll;perl522.dll -a C:\Strawberry\perl\bin\libgcc_s_sjlj-1.dll;libgcc_s_sjlj-1.dll
+-a C:\Strawberry\perl\bin\libstdc++-6.dll;libstdc++-6.dll -a C:\Strawberry\perl\bin\libwinpthread-1.dll;libwinpthread-1.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxbase30u_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_adv_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_core_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_gl_gcc_custom.dll -a C:\strawberry\perl\site\lib\Alien\wxWidgets\msw_3_0_2_uni_gcc_3_4\lib\wxmsw30u_html_gcc_custom.dll -a ./utils;script/utils -a var;script/var -a slic3r.bat;slic3r.bat -e -p -x slic3r.pl --xargs --gui -o slic3r.par
+````
 and exercise the slic3r gui to load all modules.
 
-The standalone installation is then created from the PAR archive by renaming it into a zip and adding following binaries from c:\strawberry to the root of the extracted zip:
-````
-perl5.22.1.exe
-perl522.dll
-libgcc_s_sjlj-1.dll
-libstdc++-6.dll
-libwinpthread-1.dll
-````
+The standalone installation is then created from the PAR archive by renaming it into a zip file. 
 
-The GUI build requires following DLLs in addition:
-````
-libglut-0_.dll
-wxbase30u_gcc_custom.dll
-wxmsw30u_adv_gcc_custom.dll
-wxmsw30u_core_gcc_custom.dll
-wxmsw30u_gl_gcc_custom.dll
-wxmsw30u_html_gcc_custom.dll
-````
-
-and the var directory with the icons needs to be copied to the destination directory.
-
-To run the slic3r, move the script\slic3r.pl one level up and create a following tiny windows batch in the root of the unpacked zip:
-@perl5.22.1.exe slic3r.pl %*
 A windows shortcut may be created for the GUI version. Instead of the perl.exe, it is better to use the wperl.exe to start the GUI Slic3r, because it does not open a text console.
 
+### Rationale 
 The strawberry perl is already rellocatable, which means that the perl interpreter will find the perl modules in the lib directory,
 and Windows look up the missing DLLs in the directory of the executable, therefore no further rellocation effort is necessary.
 
@@ -311,7 +300,7 @@ Remember, that these executables will unpack into a temporary directory. The dir
 `C:\Users\xxx\AppData\Local\Temp\par-xxxxxx`
 
 
-Debugging the perl, debugging on Windows
+Perl debugging on Windows
 ----------------------------------------
 
 It is possible to debug perl using the integrated debugger. The EPIC plugin for Eclipse works very well with an older eclipse-SDK-3.6.2. There is a catch though: The Perl debugger does not work correctly with multiple threads running under the Perl interpreter. If that happens, the EPIC plugin gets confused and the debugger stops working. The same happens with the Komodo IDE.
