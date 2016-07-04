@@ -14,12 +14,10 @@ A way to calibrate is to print an object as a single wall.
 
 1. Set Filament Settings->Extrusion Multiplier = 1.
 
-1. Print the [_75x10.STL](https://github.com/ahmetcemturan/SFACT/blob/master/calibration/_75x10.STL) file.
+1. Print the [20mm-box.stl](http://www.thingiverse.com/download:17274) file.
     * Set Print Settings->Infill->Infill % to 0.
     * Set Print Settings->Layers and Perimeters->Number of Perimeters = 1
     * Uncheck Print Settings->Layers and Perimeters->Detect Thin Walls
-    * Set Print Settings->Advanced->Default Extrusion Width = 0.75
-    * Set Set all of the other extrusion widths in Print Settings->Advanced = 0.
 
 1. Using Calipers measure the wall thickness of all 4 sides of the thin wall cube.  Throw out the largest value, and average the other 3. (Be sure you measure from the top of the box, not the bottom, the bottom might be flared out because of the 1st layer not being perfectly level.  Also if you have big variations it is a good idea to measure the side that is extruded last as the extrusion will have mostly stabilised by then (after the Z-move).  Try to measure the smallest number of layers possible from top as the slightest vertical misalignment of your layers will increase the measured value.  Ideally a single layer would be best but very difficult with regular calipers. (Make sure the measuring device is not biting into the filament during measurement.)
 
