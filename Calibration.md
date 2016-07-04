@@ -22,6 +22,7 @@ A way to calibrate is to print an object as a single wall.
     * Set Print Settings->Infill->Infill % to 0.
     * Set Print Settings->Layers and Perimeters->Number of Perimeters = 1
     * Set Print Settings->Advanced->Default Extrusion Width = 0.75
+    * Set Set all of the other extrusion widths in Print Settings->Advanced = 0.
 
 1. Using Calipers measure the wall thickness of all 4 sides of the thin wall cube.  Throw out the largest value, and average the other 3. (Be sure you measure from the top of the box, not the bottom, the bottom might be flared out because of the 1st layer not being perfectly level.  Also if you have big variations it is a good idea to measure the side that is extruded last as the extrusion will have mostly stabilised by then (after the Z-move).  Try to measure the smallest number of layers possible from top as the slightest vertical misalignment of your layers will increase the measured value.  Ideally a single layer would be best but very difficult with regular calipers. (Make sure the measuring device is not biting into the filament during measurement.)
 
