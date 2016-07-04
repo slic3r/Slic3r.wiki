@@ -1,10 +1,6 @@
 #Calibration
 
 ***
-This information may not work correctly with 1.3.0-dev, owing to the changes to variable-thickness thin walls. 
-***
-
-***
 
 ### First make sure You have calibrated Your E-steps..  (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
 
@@ -21,6 +17,7 @@ A way to calibrate is to print an object as a single wall.
 1. Print the [_75x10.STL](https://github.com/ahmetcemturan/SFACT/blob/master/calibration/_75x10.STL) file.
     * Set Print Settings->Infill->Infill % to 0.
     * Set Print Settings->Layers and Perimeters->Number of Perimeters = 1
+    * Uncheck Print Settings->Layers and Perimeters->Detect Thin Walls
     * Set Print Settings->Advanced->Default Extrusion Width = 0.75
     * Set Set all of the other extrusion widths in Print Settings->Advanced = 0.
 
