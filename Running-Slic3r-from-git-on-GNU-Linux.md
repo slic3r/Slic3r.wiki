@@ -87,6 +87,11 @@ perl Build.PL --gui
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
 
+If you get an error where CppGuess fails to build, use 
+````
+export LDLOADLIBS=-lstdc++
+````
+to set that flag and then run the build commands above. CppGuess usually only needs to be built once, so subsequent builds of Slic3r should not require that flag.
 ## Running Slic3r
 
 Slic3r can now be run:
