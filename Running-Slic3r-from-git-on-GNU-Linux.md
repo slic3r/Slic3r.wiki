@@ -41,7 +41,7 @@ curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 Install the following packages:
 
 ```` bash
-sudo apt-get install libboost-thread-dev libboost-system-dev
+sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev
 ````
 
 If you're using Ubuntu 12.04 LTS you need newer Boost libraries than the ones provided by that distribution. Just do this:
@@ -83,6 +83,17 @@ Otherwise use these:
 ```` bash
 perl Build.PL
 perl Build.PL --gui
+````
+
+Build.PL may complain about not being run as root. If that happens, it is recommended to use local::lib
+````
+cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+````
+and to make the following shell script to run Slic3r:
+````
+#!/bin/sh
+eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+perl ./slic3r.pl
 ````
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
