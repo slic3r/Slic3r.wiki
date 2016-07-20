@@ -11,9 +11,16 @@ There's two major branches of Slic3r -- stable and master.
 Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl.
 
 ## Install dependencies through the package manager
-
 Install the following packages:
 
+
+###Modern Ubuntu/Debian
+```` bash
+sudo apt-get install -y build-essential
+sudo apt-get build-dep slic3r
+````
+
+###Older Ubuntu/Debian (version of Slic3r in package repository is older than 1.2.x)
 ```` bash
 sudo apt-get install -y git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev
 ````
@@ -39,13 +46,12 @@ curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ## Install Boost
 
 Install the following packages:
-
+###Most Debian-based distros (Ubuntu, etc)
 ```` bash
 sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev
 ````
 
-If you're using Ubuntu 12.04 LTS you need newer Boost libraries than the ones provided by that distribution. Just do this:
-
+###Ubuntu 12.04 LTS Instructions
 ```` bash
 sudo add-apt-repository ppa:boost-latest/ppa
 sudo apt-get update
@@ -70,39 +76,38 @@ Hint: use git pull to update your copy if you've already cloned the repository. 
 git pull origin <current_branch>
 ````
 ## Install dependencies
-
-If you're using perlbrew, use these commands:
-
+### Using perlbrew
 ```` bash
 sudo CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL
 sudo CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
 ````
 
-Otherwise use these:
+### Everyone else:
+```` bash
+cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+````
 
 ```` bash
 perl Build.PL
 perl Build.PL --gui
 ````
 
-Build.PL may complain about not being run as root. If that happens, it is recommended to use local::lib
-````
-cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
-````
-and to make the following shell script to run Slic3r:
-````
+
+Create a file in your favorite text editor, call it `slic3r` and paste the following into it:
+```` bash
 #!/bin/sh
 eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
 perl ./slic3r.pl
 ````
+Mark it as executable with `chmod +x slic3r`
 
-(The `--gui` one is not needed if you don't need the graphical interface.)
 
 If you get an error where CppGuess fails to build, use 
 ````
 export LDLOADLIBS=-lstdc++
 ````
-to set that flag and then run the build commands above. CppGuess usually only needs to be built once, so subsequent builds of Slic3r should not require that flag.
+to set that flag and then try running `perl Build.PL` again. CppGuess usually only needs to be built once, so subsequent builds of Slic3r should not require that flag.
+
 ## Running Slic3r
 
 Slic3r can now be run:
@@ -110,7 +115,10 @@ Slic3r can now be run:
 ```` bash
 ./slic3r.pl
 ````
-
+or 
+```` bash
+./slic3r
+````
 ## Other Distributions
 
 ### Debian 8 (Jessie)
