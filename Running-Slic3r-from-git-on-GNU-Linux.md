@@ -115,7 +115,7 @@ Slic3r can now be run:
 ```` bash
 ./slic3r.pl
 ````
-or 
+or (if you made the file above)
 ```` bash
 ./slic3r
 ````
