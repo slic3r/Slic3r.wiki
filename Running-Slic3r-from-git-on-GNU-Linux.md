@@ -138,7 +138,8 @@ $ git pull
 ### Build Slic3r
 ```` bash
 $ eval $(perl -Mlocal::lib)
-$ export LDLOADLIBS=-lstdc++ perl Build.PL
+$ export LDLOADLIBS=-lstdc++
+$ perl Build.PL
 $ perl Build.PL --gui
 ````
 
