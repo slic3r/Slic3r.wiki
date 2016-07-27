@@ -2,31 +2,6 @@ Slic3r in source code form could be run with Perl and its dependencies installed
 
 You need to get the source, install Perl, its dependencies to get Slic3r runs. The steps are outlined below.
 
-# Installing the Boost libraries
-Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0 (or whatever your version is). Enter that directory from the prompt and type:
-
-    bootstrap.bat mingw
-    b2 toolset=gcc link=static runtime-link=static variant=release
-
-# Getting the Slic3r source
-The best way for getting the source is to install git so that you can stay up-to-date easily.
-
-## Installing Git for Windows
-You can install Git by downloading this package:
- * [Git for Windows](https://git-scm.com/download/win)
-
-If asked, choose to run git from Windows prompt (_adjust path environment_) instead of git Bash. Line ending conversions don't matter, choose the default.
-
-There are also several alternatives:
- * [GitHub for Windows](http://windows.github.com/) Simplified and GUI tools developed by GitHub team.
- * [TortoiseGit](https://code.google.com/p/tortoisegit/) GUI with shell integration. UI inspired by TortoiseSvn.
- * [Msysgit](http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git). The port of the original Git library, provides command prompt and API. The GUI ports listed above actually depends and includes a copy of msysgit.
-
-## Cloning the source
-Open a command prompt and move to the directory where you want to create a Slic3r working copy.
-Then issue this command: `git clone git://github.com/alexrj/Slic3r.git` or `git clone http://github.com/alexrj/Slic3r.git`
-It will create a `Slic3r` directory in the current position. Issue `git checkout stable` to switch to the stable branch (fewer changes).
-
 # Installing a Perl for Windows
 
 You can choose between Citrus Perl or Strawberry Perl. Either will do. They include MinGW which faciliates installing additional Perl modules.
@@ -66,8 +41,35 @@ You will need to open the `citrusterm` prompt every time you want to launch Slic
 Now continue with the installing dependencies section.
 
 # Installing the dependencies
-The Slic3r depends on few modules. We will be downloading, compiling and installing them. The `Build.PL` script will do the magic for us.
+## Installing the Boost libraries
+Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0 (or whatever your version is). Run the following instructions from the Perl command prompt 
+````
+cd C:\dev\boost_1_59_0
+bootstrap.bat mingw
+b2 toolset=gcc link=static runtime-link=static variant=release
+````
 
+# Getting the Slic3r source
+The best way for getting the source is to install git so that you can stay up-to-date easily.
+
+## Installing Git for Windows
+You can install Git by downloading this package:
+ * [Git for Windows](https://git-scm.com/download/win)
+
+If asked, choose to run git from Windows prompt (_adjust path environment_) instead of git Bash. Line ending conversions don't matter, choose the default.
+
+There are also several alternatives:
+ * [GitHub for Windows](http://windows.github.com/) Simplified and GUI tools developed by GitHub team.
+ * [TortoiseGit](https://code.google.com/p/tortoisegit/) GUI with shell integration. UI inspired by TortoiseSvn.
+ * [Msysgit](http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git). The port of the original Git library, provides command prompt and API. The GUI ports listed above actually depends and includes a copy of msysgit.
+
+## Cloning the source
+Open a command prompt and move to the directory where you want to create a Slic3r working copy.
+Then issue this command: `git clone git://github.com/alexrj/Slic3r.git` or `git clone http://github.com/alexrj/Slic3r.git`
+It will create a `Slic3r` directory in the current position. Issue `git checkout stable` to switch to the stable branch (fewer changes).
+
+
+# Building Slic3r
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the build process to verify the dependence installed:
 ```
