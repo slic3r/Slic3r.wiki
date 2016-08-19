@@ -156,6 +156,9 @@ and exercise the slic3r gui to load all modules.
 
 Rename the slic3r.par file to slic3r.zip and decompress. Most of the code needed to execute Slic3r is there, only the perl executable is missing for the command line slic3r, and the WxWidgets shared libraries and the liblzma shared library are missing for the GUI version.
 
+== Alternative ==
+There's a Powershell script in the util/ directory that runs PAR with what should be everything necessary.
+
 7) Collecting the dependent shared libraries, making the link paths relative
 ----------------------------------------------------------------------------
 
