@@ -285,6 +285,9 @@ A windows shortcut may be created for the GUI version. Instead of the perl.exe, 
 The strawberry perl is already rellocatable, which means that the perl interpreter will find the perl modules in the lib directory,
 and Windows look up the missing DLLs in the directory of the executable, therefore no further rellocation effort is necessary.
 
+## Alternative
+Run the PowerShell script in [utils/package_win32.ps1](https://github.com/alexrj/Slic3r/blob/master/utils/package_win32.ps1). This will run pp and archive everything. 
+
 
 Packing on Windows, a single EXE solution
 -----------------------------------------
