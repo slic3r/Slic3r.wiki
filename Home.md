@@ -7,3 +7,5 @@ Trying to get Slic3r running from GIT? Instructions for getting the dependencies
 
 If you want to contribute to the Slic3r development, checkout the [[TODO]] page which lists tasks available for contributors.
 
+Other useful pages:
+* [[Code:-Adding-new-option-to-GUI-CLI|]] - What files need to be modified to add a new configuration option to the CLI/GUI.
