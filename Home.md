@@ -5,6 +5,9 @@ Looking to report an issue with Slic3r? The [[Quick guide to writing good bug re
 ## Development
 Trying to get Slic3r running from GIT? Instructions for getting the dependencies installed are available for [[OS X|Running Slic3r from git on OS X]], [[GNU/Linux|Running Slic3r from git on GNU Linux]] and [[Windows|https://github.com/alexrj/Slic3r/wiki/Running-Slic3r-from-git-on-Windows]].
 
+* Prebuilt Win32 builds of Slic3r pull requests (other branches), https://bintray.com/lordofhyphens/Slic3r/Slic3r_Branches
+    * These are considered highly experimental, please post any issues in the related pull request thread. 
+
 If you want to contribute to the Slic3r development, checkout the [[TODO]] page which lists tasks available for contributors.
 
 Other useful pages:
