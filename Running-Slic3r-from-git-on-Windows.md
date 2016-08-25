@@ -42,7 +42,8 @@ Now continue with the installing dependencies section.
 
 # Installing the dependencies
 ## Installing the Boost libraries
-Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0 (or whatever your version is). Run the following instructions from the Perl command prompt 
+# Slic3r is known to work with [Boost 1.59.0](https://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.7z/download). 1.61.0 changed things and thus the build instructions do not work for it. 
+Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0. Run the following instructions from the Perl command prompt 
 ````
 cd C:\dev\boost_1_59_0
 bootstrap.bat mingw
