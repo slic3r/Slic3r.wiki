@@ -1,4 +1,8 @@
 This is a list of frequently asked questions - and answers - regarding Slic3r.
+* [Speed](https://github.com/alexrj/Slic3r/wiki/FAQ#speed)
+* [Configuration](https://github.com/alexrj/Slic3r/wiki/FAQ#configuration)
+* [Troubleshooting](https://github.com/alexrj/Slic3r/wiki/FAQ#troubleshooting)
+* [Advanced topics](https://github.com/alexrj/Slic3r/wiki/FAQ#advanced-topics)
 
 ## Speed
 
