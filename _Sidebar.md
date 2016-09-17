@@ -10,3 +10,5 @@
         * [Custom Gcode Parameter Names](https://github.com/alexrj/Slic3r/wiki/Parameter-names-for-Custom-GCode)
 
 ***
+
+* [Other Documentation](https://github.com/alexrj/Slic3r/wiki/Documentation)
