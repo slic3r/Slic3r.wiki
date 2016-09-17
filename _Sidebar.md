@@ -8,6 +8,8 @@
 * Configuring Slic3r
     * Printer Presets 
         * [Custom Gcode Parameter Names](https://github.com/alexrj/Slic3r/wiki/Parameter-names-for-Custom-GCode)
+    * Advanced
+        * [Post-processing Scripts](https://github.com/alexrj/Slic3r/wiki/Writing-post-processing-scripts)
 
 ***
 
