@@ -20,7 +20,7 @@ See [this page](http://juerd.nl/site.plp/perlstyle) for a good and comprehensive
 
 * Better support material
 
-* Dual extruders
+* <strike>Dual extruders</strike>
 
 * Auto-plating
 
