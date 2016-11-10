@@ -10,7 +10,7 @@ Citrus Perl installs cleanly into a standalone folder and won't touch the Window
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 
-At the time of writing we recommend Strawberry Perl 5.22 as it's the most up-to-date.
+At the time of writing we recommend Strawberry Perl 5.18 as it currently avoids a known bug in Slic3r on 64-bit systems.
 
 ## Strawberry Perl
 * Download a copy from http://strawberryperl.com/ Select version 5.22.
