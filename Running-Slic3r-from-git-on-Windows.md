@@ -13,7 +13,7 @@ Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the
 At the time of writing we recommend Strawberry Perl 5.18 as it currently avoids a known bug in Slic3r on 64-bit systems.
 
 ## Strawberry Perl
-* Download a copy from http://strawberryperl.com/ Select version 5.22.
+* Download a copy from http://strawberryperl.com/ Select version 5.18.
 * Install it, following the on screen instruction. Basically that means keep clicking Next.
 * Now your command prompt is loaded with Perl. You start the command prompt with...
   * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
