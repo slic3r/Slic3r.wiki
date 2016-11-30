@@ -252,8 +252,8 @@ Lightly edited and adapted to Markdown by Joseph Lenox [@lordofhyphens](https://
     OpenGL-0.6704  
     http://search.cpan.org/~chm/OpenGL-0.6704_03/  
     extract OpenGL-0.6704.tar.gz  
-    apply OpenGL-0.6704-Win64.patch
-    copy freeglut-2.8.1\include\GL\*.h to OpenGL-0.6704\include\GL
+    apply OpenGL-0.6704-Win64.patch  
+    copy freeglut-2.8.1\include\GL\*.h to OpenGL-0.6704\include\GL  
     copy freeglut-2.8.1\lib\x64\freeglut_static.lib OpenGL-0.6704\FreeGLUT\freeglut.lib
     ````
     set CL=/DFREEGLUT_STATIC /DNDEBUG /MD /DNO_STRICT
