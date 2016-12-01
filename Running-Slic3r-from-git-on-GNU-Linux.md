@@ -38,6 +38,7 @@ Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22, 5.24: in other words a
  $ sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev 
  $ sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev
 ````
+Note: depending on your version of Debian, you may need to install `libwxgtk-media3.0-dev` instead of 2.8.
 
 #### Debian 7 (Wheezy) or Ubuntu 14.04 or 12.02
 ```` bash
