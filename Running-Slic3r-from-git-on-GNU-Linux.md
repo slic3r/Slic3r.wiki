@@ -162,7 +162,7 @@ $ sudo CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
 
 ## CppGuess
 If you get an error where CppGuess fails to build, use 
-````
+```` bash
 export LDLOADLIBS=-lstdc++
 ````
 to set that flag and then try running `perl Build.PL` again. CppGuess usually only needs to be built once, so subsequent builds of Slic3r should not require that flag.
