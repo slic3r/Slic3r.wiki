@@ -26,7 +26,7 @@ Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22, 5.24: in other words a
 ### General Libraries
 #### Ubuntu 16.04
 ```` bash
- $ sudo apt install build-essential libgtk2.0-dev libwxgtk3.0-dev libwx-perl libmodule-build-perl git cpanminus libextutils-cppguess-perl libboost-all-dev libxmu-dev liblocal-lib-perl
+ $ sudo apt install build-essential libgtk2.0-dev libwxgtk3.0-dev libwx-perl libmodule-build-perl git cpanminus libextutils-cppguess-perl libboost-all-dev libxmu-dev liblocal-lib-perl wx-common libopengl-perl libwx-glcanvas-perl
  $ sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media3.0-dev
  $ sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev
 ````
