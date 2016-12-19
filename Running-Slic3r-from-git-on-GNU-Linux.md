@@ -1,5 +1,6 @@
 
 # Installing Slic3r
+## Do NOT install with sudo! ##
 
 ## How to use this document
 This document is divided into sections.
@@ -7,6 +8,8 @@ This document is divided into sections.
 * [[Get Slic3r|Running-Slic3r-from-git-on-GNU-Linux#get-slic3r]]
 * [[Update Slic3r|Running-Slic3r-from-git-on-GNU-Linux#update-slic3r]]
 * [[Build Slic3r|Running-Slic3r-from-git-on-GNU-Linux#build-slic3r]]
+
+
 
 Notes/instructions specific to a particlar Linux distribution are included as a subsection of the main section. So the prerequisite instructions for Ubuntu 16.04 are listed in the **Installing Prerequisites** section, under **Ubuntu 16.04**. If you do not see a section for your distribution of choice then use the general instructions (if available) or translate the information from one of the other distributions to your own. 
 
@@ -102,10 +105,11 @@ emerge =media-gfx/Slic3r-9999
 #### Building by Hand:
 NOTE -- letting App-cpanminus do its thing on a Gentoo Linux system has a high chance of messing up your system image!  Proceed with caution.
 
+Install [local::lib](https://packages.gentoo.org/packages/dev-perl/local-lib). This should let Slic3r's use of cpanm not break your system. 
+
 ```` bash
 layman -a perl-experimental-snapshots
 emerge App-cpanminus
-emerge dev-perl/Moo
 ````
 
 ### Perlbrew
@@ -138,7 +142,6 @@ $ git pull
 
 ### Build Slic3r
 ```` bash
-$ eval $(perl -Mlocal::lib)
 $ export LDLOADLIBS=-lstdc++
 $ perl Build.PL
 $ perl Build.PL --gui
@@ -147,7 +150,6 @@ $ perl Build.PL --gui
 Create a file in your favorite text editor, call it `slic3r` and paste the following into it:
 ```` bash
 #!/bin/sh
-eval $(perl -Mlocal::lib)
 perl ./slic3r.pl $*
 ````
 Mark it as executable with `chmod +x slic3r`
