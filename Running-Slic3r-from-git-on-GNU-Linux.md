@@ -94,6 +94,26 @@ sudo yum install git curl gcc-c++ perl-Wx \
 $ curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ````
 
+
+#### Fedora 24/25
+```` bash
+sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
+    perl-Module-Build perl-App-cpanminus perl-Moo \
+    perl-Math-PlanePath perl-Boost-Geometry-Utils \
+    perl-Math-ConvexHull perl-Math-Geometry-Voronoi perl-parent \
+    perl-Growl-GNTP perl-Class-XSAccessor perl-XML-SAX-ExpatXS \
+    perl-Math-ConvexHull-MonotoneChain perl-ExtUtils-XSpp \
+    perl-ExtUtils-CppGuess perl-ExtUtils-Typemaps-Default \
+    perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
+    perl-Text-Diff perl-Module-Build-WithXSpp
+````
+```` sudo cpan
+$ install App::cpanminus
+$ install PAR
+$ install PAR::Packer
+$ quit
+````
+
 ### Gentoo
 
 #### Via overlay:
