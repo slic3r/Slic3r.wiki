@@ -1,1 +1,1 @@
-This guide was moved to https://github.com/alexrj/Slic3r/blob/master/CONTRIBUTING.md
+This guide was moved to https://github.com/alexrj/Slic3r/blob/master/.github/CONTRIBUTING.md
