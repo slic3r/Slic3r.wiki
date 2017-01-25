@@ -9,8 +9,9 @@ Make sure that the following steps are fulfilled *before* trying to tweak Slic3r
 - everything is _properly_ aligned.
 - everything is wired up correctly
 - steps/mm are set up correctly (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
-- If possible get an Infrared thermometer and measure hot accurately your hotend will heat up. Keep your offset in mind!
+- If possible get an Infrared thermometer and measure hot accurately your hotend will heat up. It should not have much difference
 - Same Counts for The Heated Bed (If available) 
+- Make sure the bed is leveled good and the nozzle height set up correctly (very important!) a good tutorial can be found [here](https://youtu.be/_BuuGswqWWE?list=PLTCCNNvHC8PDR_jQy609toqq8EAfhiOOL)
 
 ***
 ### Set up Slic3r initially
@@ -26,6 +27,31 @@ Your Printer is now very roughly set up and you should be able to print
 ***
 ### Finetuning
 
+#### Temperature
+>
+> This part is a Work in progress! no guarantee!
+>
+For temperature settings you should first get the recommended temperature range from your supplyer.  
+In this example we use PLA with a recommended Temperature range of 180-200°  
+
+- Get the [Heattower](http://www.thingiverse.com/download:3237442) stl File
+- Put it in Slic3r
+- Go to Print Settings. Choose the following Settings:
+``` cfg
+General:
+- Layer height: 0.2 mm
+- Perimeters: 1
+- Solid Layers Top: 0, Bottom: 3
+
+Infill:
+- Fill density: 0%
+
+Speed:
+- Perimeters: 40 mm/s 
+``` 
+
+
+***
 A way to calibrate is to print an object as a single wall.
 
 1. Measure your filament and enter it (measure across multiple places using -digital- manual calipers and enter the average to 2 sig figs (2.8 or 1.7 respectfully)
