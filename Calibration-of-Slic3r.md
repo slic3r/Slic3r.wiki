@@ -2,13 +2,22 @@
 
 ***
 
-### First make sure You have calibrated Your E-steps..  (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
+### Before starting to tweak Slic3r Settings, make sure your printer is properly set up.
+Prusa has some neat [Calculators](http://www.prusaprinters.org/calculator/) for setting up a printer  
 
+Make sure that the following steps are fulfilled *before* trying to tweak Slic3r Settings
+- everything is _properly_ aligned.
+- everything is wired up correctly
+- steps/mm are set up correctly (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
+
+***
+### Set up Slic3r initially
+At first startup a Setup Wizard will occur and guide you threw the basic settings.
 ***
 
 A way to calibrate is to print an object as a single wall.
 
-1. Measure your filament and enter it (measure across multiple places using digital calipers and enter the average to 2 sig figs (2.8 or 1.7 respectfully)
+1. Measure your filament and enter it (measure across multiple places using -digital- manual calipers and enter the average to 2 sig figs (2.8 or 1.7 respectfully)
 
 1. Enter your nozzle diameter (no need to measure, just enter the number you bought it as. Nozzle diameter only affects bridging.
 
