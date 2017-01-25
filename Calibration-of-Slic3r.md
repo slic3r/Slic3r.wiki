@@ -25,9 +25,7 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 
 Your Printer is now very roughly set up and you should be able to print
 
->
 ***
-
 ### Finetuning
 
 #### Temperature
