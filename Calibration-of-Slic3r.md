@@ -35,7 +35,7 @@ Your Printer is now very roughly set up and you should be able to print
 For temperature settings you should first get the recommended temperature range from your supplyer.  
 In this example we use PLA with a recommended Temperature range of 180-200°  
 
-- Get the [Heattower](http://www.thingiverse.com/download:3237442) stl File
+- Get the [Heattower](http://www.thingiverse.com/download:3237501) stl File
 - Put it in Slic3r
 - Go to Print Settings. Choose the following Settings:
 ``` cfg
