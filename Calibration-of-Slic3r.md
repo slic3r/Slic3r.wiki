@@ -24,8 +24,10 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 6. If you have a bed, set the bed Temperature to 60°(PLA) or 110(ABS)
 
 Your Printer is now very roughly set up and you should be able to print
-***
+
 >
+***
+
 ### Finetuning
 
 #### Temperature
