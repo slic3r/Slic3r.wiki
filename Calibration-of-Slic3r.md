@@ -9,11 +9,22 @@ Make sure that the following steps are fulfilled *before* trying to tweak Slic3r
 - everything is _properly_ aligned.
 - everything is wired up correctly
 - steps/mm are set up correctly (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
+- If possible get an Infrared thermometer and measure hot accurately your hotend will heat up. Keep your offset in mind!
+- Same Counts for The Heated Bed (If available) 
 
 ***
 ### Set up Slic3r initially
-At first startup a Setup Wizard will occur and guide you threw the basic settings.
+At first startup a Setup Wizard will occur and guide you through the basic settings. The most steps will be self explanatory but we will include them for completeness  
+1. Choose your G-code Flavour. This should match your Firmware. If you have a Smoothieboard for Ecample, choose "Smoothieware"
+2. Set up your Bed Size (in mm)
+3. Choose Your Nozzle Diameter - Do not measure around. Just put in the value you bought it with
+4. Type in your Filament Diameter (1.75 or 3mm) again - do not measure around. We will tweak this value later
+5. Choose the temperature for the Filament you are using 190°(PLA) or 220°(ABS) - we will tweak this later
+6. If you have a bed, set the bed Temperature to 60°(PLA) or 110(ABS)
+
+Your Printer is now very roughly set up and you should be able to print
 ***
+### Finetuning
 
 A way to calibrate is to print an object as a single wall.
 
