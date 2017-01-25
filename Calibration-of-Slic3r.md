@@ -19,16 +19,36 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 1. Choose your G-code Flavour. This should match your Firmware. If you have a Smoothieboard for Ecample, choose "Smoothieware"
 2. Set up your Bed Size (in mm)
 3. Choose Your Nozzle Diameter - Do not measure around. Just put in the value you bought it with
-4. Type in your Filament Diameter (1.75 or 3mm) again - do not measure around. We will tweak this value later
+4. Type in your Filament Diameter (1.75 or 3mm) again - do not measure around. We will tweak this value later (Finetuning)
 5. Choose the temperature for the Filament you are using 190°(PLA) or 220°(ABS) - we will tweak this later
 6. If you have a bed, set the bed Temperature to 60°(PLA) or 110(ABS)
+
+To get a rough estimate at the needed Nozzletemperature needed go In your controlsoftware
 
 Your Printer is now very roughly set up and you should be able to print
 
 ***
 ### Finetuning
 
-#### Temperature
+#### Filamentsettings
+
+##### Diameter
+- Get Your Caliphers and measure the thickness of your Filament
+- move roughly ~20 centimeters further and measure again
+- repeat this set 4 Times so you have 5 Values and 1m of measured Filament. The values could for example be: (1.72mm; 1.74mm; 1.73mm; 1.71mm; 1.77mm)
+- Take the average by adding the values together and dividing them by 5:
+```
+1.72
+1.74
+1.73
+1.71
+1.77 +
+=========
+8.67/5 = 1.734
+```
+- Take the result (in this Example 1.734) and put it into your Filament Settings.
+
+##### Temperature
 
  This part is a Work in progress! no guarantee!
 
