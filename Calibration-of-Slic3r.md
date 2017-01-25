@@ -25,15 +25,16 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 
 Your Printer is now very roughly set up and you should be able to print
 ***
+>
 ### Finetuning
 
 #### Temperature
->
-> This part is a Work in progress! no guarantee!
->
+
+ This part is a Work in progress! no guarantee!
+
 For temperature settings you should first get the recommended temperature range from your supplyer.  
 In this example we use PLA with a recommended Temperature range of 180-200°  
->
+
 - Get the [Heattower](http://www.thingiverse.com/download:3237442) stl File
 - Put it in Slic3r
 - Go to Print Settings. Choose the following Settings:
@@ -49,8 +50,8 @@ Infill:
 Speed:
 - Perimeters: 40 mm/s 
 ``` 
->
 
+***
 
 ***
 A way to calibrate is to print an object as a single wall.
