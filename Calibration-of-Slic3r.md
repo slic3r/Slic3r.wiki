@@ -60,7 +60,7 @@ Your Printer is now very roughly set up and you should be able to print
 
 ##### First Layer Height
 
-A good tutorial for the first layer Height can be found [here](http://manual.slic3r.org/first-print/first-layer)
+A good tutorial for the first layer Height can be found in the Slic3r manual [here](http://manual.slic3r.org/first-print/first-layer)
 
 ##### Extrusion Multiplier
 
