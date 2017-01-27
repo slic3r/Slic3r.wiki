@@ -62,8 +62,6 @@ Your Printer is now very roughly set up and you should be able to print
 
 A good tutorial for the first layer Height can be found in the Slic3r manual [here](http://manual.slic3r.org/first-print/first-layer)
 
-##### Extrusion Multiplier
-
 ##### Temperature
 
  This part is a Work in progress! no guarantee!
@@ -86,6 +84,9 @@ Infill:
 Speed:
 - Perimeters: 40 mm/s 
 ``` 
+
+##### Extrusion Multiplier
+Print out the general purpose 20mm Cube with the following Settings:
 
 ***
 
