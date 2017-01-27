@@ -58,6 +58,10 @@ Your Printer is now very roughly set up and you should be able to print
 ```
 - Take the result (in this Example 1.734) and put it into your Filament Settings.
 
+##### First Layer Height
+
+A good tutorial for the first layer Height can be found [here](http://manual.slic3r.org/first-print/first-layer)
+
 ##### Extrusion Multiplier
 
 ##### Temperature
