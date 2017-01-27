@@ -40,7 +40,6 @@ Your Printer is now very roughly set up and you should be able to print
 - Download the calibration files:  
 [Heattower.stl](http://www.thingiverse.com/download:3237501)  
 [20-mm box.stl](http://www.thingiverse.com/download:3246073)  
-[Retraction_Twins.stl](http://www.thingiverse.com/download:3246195)
 
 - Do this finetuning for every manufacturer/material you want to use for best results You will see why on the "temperature" part
  
@@ -115,27 +114,6 @@ Tips:
 - Try to measure the smallest number of layers possible from top as the slightest vertical misalignment of your layers will increase the measured value. Ideally a single layer would be best but very difficult with regular calipers.
 - Make sure you dont apply to much pressure with your caliphers (Make sure the measuring device is not biting into the filament during measurement.)
 
-#### Retraction
-Typical Retraction issue:
-![retraction issue](https://lh3.googleusercontent.com/HmB7cE31oOWIs3adb_CgmxwJ_g0tjoU3mk7Pol3HXPSbvIE6QKc3AlJHVQOi1rrbPQ1_ZvDqyfolBoRO7QK6Cm_OymE)
-To understand retraction it is important to understand one of the most common misunderstandings of retraction.
-
-Retraction does *not* (only to a very minimal value) suck the melted filament out of the nozzle. instead it relieves pressure which forces the filament out.
-
-There is a lot of misunderstanding out there on to which retraction values to choose. I've seen values out there between 0.1 and 20mm
-The best value is the minimum amount required to stop oozing/leaking/stringing
-- in general a value between 1 and 5mm* is good. If you still have issues with 5mm turn down the Temperature. Also increasing Travelspeed (Advanced tuning) might help.
-
-1. Print the retraction Twins with the following Settings:
-```
-- Layer Height: 0.3mm 
-- Infill: 25% 
-- Perimeters: 2
-- Solid Top Layers: 2
-- Solid Bottom Layers: 2
-```
-
-*Bowden setups might need a little more retraction as the filament will act like a spring in the bowden tube.
 
 **Do not forget to save Your calibration settings.**
 
@@ -145,6 +123,7 @@ The best value is the minimum amount required to stop oozing/leaking/stringing
 - Switch to expert mode
 - Download the calibration files:  
 [Speedpillar.stl](http://www.thingiverse.com/download:3246074)  
+[Retraction_Twins.stl](http://www.thingiverse.com/download:3246195)  
 
 #### Speed
 Once the printer is reliably producing good quality prints it may be desirable to increase the speed. Doing this provides several benefits, the most obvious of which is that the results are produced quicker, but also faster print times can be utilised in producing more layers, i.e. lower layer height, thus improving perceived print quality. An additional benefit is that a faster travel movement, between extrusions, can reduce the effects of oozing.
@@ -177,3 +156,35 @@ Tips:
 
 1. After that set your outer perimeters to a lower Value. Personally I use 30mm/s for them no matter what (check if your temperature is not to high for that.) Same counts for first layer speed.
 1. You might set your infill speed slightly faster but when tuning speed to max I would set them to 90-110% of Perimeter speed to ensure maximal stability and Layer bond.
+
+#### Retraction
+Typical Retraction issue:  
+![retraction issue](https://lh3.googleusercontent.com/HmB7cE31oOWIs3adb_CgmxwJ_g0tjoU3mk7Pol3HXPSbvIE6QKc3AlJHVQOi1rrbPQ1_ZvDqyfolBoRO7QK6Cm_OymE)
+To understand retraction it is important to understand one of the most common misunderstandings of retraction.
+
+Retraction does *not* (only to a very minimal value) suck the melted filament out of the nozzle. instead it relieves pressure which forces the filament out.
+
+There is a lot of misunderstanding out there on to which retraction values to choose. I've seen values out there between 0.1 and 20mm
+The best value is the minimum amount required to stop oozing/leaking/stringing
+- in general a value between 1 and 5mm* is good. If you still have issues with 5mm turn down the Temperature. Also increasing Travelspeed (Advanced tuning) might help.
+
+1. Set up your travelspeed before tweaking retraction settings! (Part advanced tuning)
+1. Print the retraction Twins with the following Settings:
+```
+- Layer Height: 0.3mm 
+- Infill: 25% 
+- Perimeters: 2
+- Solid Top Layers: 2
+- Solid Bottom Layers: 2
+
+- Retraction: 0.5mm
+- Retraction speed: 40-80mm/s based on what your hardware is capable of
+```
+1. Print the retraction twins with 0.5mm increased retraction until you almost cannot see any "blobs" anymore.
+1. If 5mm are not enough try lowering your print temperature.
+
+*Bowden setups might need a little more retraction as the filament will act like a spring in the bowden tube.
+
+#### Max Overhang and Support material generation
+
+#### Bridging
