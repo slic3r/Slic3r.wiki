@@ -116,6 +116,8 @@ Tips:
 - Make sure you dont apply to much pressure with your caliphers (Make sure the measuring device is not biting into the filament during measurement.)
 
 #### Retraction
+Typical Retraction issue:
+![retraction issue](https://lh3.googleusercontent.com/HmB7cE31oOWIs3adb_CgmxwJ_g0tjoU3mk7Pol3HXPSbvIE6QKc3AlJHVQOi1rrbPQ1_ZvDqyfolBoRO7QK6Cm_OymE)
 To understand retraction it is important to understand one of the most common misunderstandings of retraction.
 
 Retraction does *not* (only to a very minimal value) suck the melted filament out of the nozzle. instead it relieves pressure which forces the filament out.
@@ -123,6 +125,15 @@ Retraction does *not* (only to a very minimal value) suck the melted filament ou
 There is a lot of misunderstanding out there on to which retraction values to choose. I've seen values out there between 0.1 and 20mm
 The best value is the minimum amount required to stop oozing/leaking/stringing
 - in general a value between 1 and 5mm* is good. If you still have issues with 5mm turn down the Temperature. Also increasing Travelspeed (Advanced tuning) might help.
+
+1. Print the retraction Twins with the following Settings:
+```
+- Layer Height: 0.3mm 
+- Infill: 25% 
+- Perimeters: 2
+- Solid Top Layers: 2
+- Solid Bottom Layers: 2
+```
 
 *Bowden setups might need a little more retraction as the filament will act like a spring in the bowden tube.
 
