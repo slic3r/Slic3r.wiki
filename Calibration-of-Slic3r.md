@@ -33,7 +33,7 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 Your Printer is now very roughly set up and you should be able to print
 
 ***
-### Finetuning
+### Basic tuning
 #### Requirements
 - You are able to print with your rough setup
 - Switch to expert mode
@@ -115,3 +115,14 @@ Tips:
 - Make sure you dont apply to much pressure with your caliphers (Make sure the measuring device is not biting into the filament during measurement.)
 
 **Do not forget to save Your calibration settings.**
+
+### Advanced tuning
+#### Requirements
+- You are able to print in reasonable quality after your "Basic Tuning"
+- Switch to expert mode
+- Download the calibration files:  
+[Speedtest]()  
+
+#### Speed
+Once the printer is reliably producing good quality prints it may be desirable to increase the speed. Doing this provides several benefits, the most obvious of which is that the results are produced quicker, but also faster print times can be utilised in producing more layers, i.e. lower layer height, thus improving perceived print quality. An additional benefit is that a faster travel movement, between extrusions, can reduce the effects of oozing.
+##### Perimeters
