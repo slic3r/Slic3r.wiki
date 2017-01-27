@@ -35,10 +35,10 @@ Your Printer is now very roughly set up and you should be able to print
 ### Finetuning
 #### Requirements
 - You are able to print with your rough setup
-- Download the Calibration Files:
-[Heattower](http://www.thingiverse.com/download:3237501)
-[General Purpose 20mm Cube](http://www.thingiverse.com/download:17274)
-
+- Download the Calibration Files:  
+[Heattower](http://www.thingiverse.com/download:3237501)  
+[General Purpose 20mm Cube](http://www.thingiverse.com/download:17274)  
+ 
 
 #### Filamentsettings
 
