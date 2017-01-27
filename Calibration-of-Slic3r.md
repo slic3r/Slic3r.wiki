@@ -128,6 +128,6 @@ Once the printer is reliably producing good quality prints it may be desirable t
 
 - For speed it is recommended to first adjust the travelspeed. Increment it slowly up until you can see errors and/or are not comfortable with anymore. Then take a value that is 10-20% lower.
 - Always choose a reasonable low homing speed as the printhead will bash into the endstops and might damage them over time!
-- It is also important to know that speed is limited by hardware setup, temperature *and* Data transfer. If the Hardware is capable enough you might switch to printing from *a good and fast high class rating* SD card as you might print up to 60% faster ;)  (video [here](https://youtu.be/SBZ7MfvAsGc) )
+- It is also important to know that speed is limited by hardware setup, temperature *and* Data transfer. If the Hardware is capable enough you might switch to printing from *a good and fast high class rating* SD card as you might print up to 60% faster ;)  ( [video here](https://youtu.be/SBZ7MfvAsGc) )
 
 ##### Perimeters
