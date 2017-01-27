@@ -35,9 +35,12 @@ Your Printer is now very roughly set up and you should be able to print
 ### Finetuning
 #### Requirements
 - You are able to print with your rough setup
+- Switch to expert mode
 - Download the Calibration Files:  
 [Heattower](http://www.thingiverse.com/download:3237501)  
 [General Purpose 20mm Cube](http://www.thingiverse.com/download:17274)  
+
+- Do this Finetuning for eevery Manufacturer/Filament you want to use for best results
  
 
 #### Filamentsettings
@@ -87,8 +90,14 @@ Speed:
 
 ##### Extrusion Multiplier
 Print out the general purpose 20mm Cube with the following Settings:
-
-***
+``` cfg
+- vase mode (single outline, no infill, no top or bottom layers)
+- extrusion multiplier: 1
+- extrusion width = nozzle width
+```
+- Measure the walls thickness with a caliper in several 8 places and get an average.
+- Change your extrusion multiplier:  new multiplier = old multiplier x (extrusion width / average measurement)
+- Repeat until you are happy
 
 ***
 A way to calibrate is to print an object as a single wall.
