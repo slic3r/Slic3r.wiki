@@ -199,5 +199,10 @@ Top layers: 3
 Bottom Layers: 3
 ```
 2. Afterwards you can look at which overhang your printer starts to fail. set the support treshold in slicer below that treshold.
+
 - It is recommended to have cooling enabled!
+
 #### Bridging
+
+### Final test
+A common test for the own Printer is the ["Benchy"](http://www.thingiverse.com/thing:763622) - print it without support!
