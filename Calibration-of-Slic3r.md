@@ -12,6 +12,12 @@ Make sure that the following steps are fulfilled *before* trying to tweak Slic3r
 - If possible get an Infrared thermometer and measure hot accurately your hotend will heat up. It should not have much difference
 - Same Counts for The Heated Bed (If available) 
 - Make sure the bed is leveled good and the nozzle height set up correctly (very important!) a good tutorial can be found [here](https://youtu.be/_BuuGswqWWE?list=PLTCCNNvHC8PDR_jQy609toqq8EAfhiOOL)
+- You have installed a Host Software and sucessfully connected your Printer
+- You have the appropriate Tools
+
+#### Tools:
+- Calipher (good manual Caliphers are to be preferred over digital ones)
+- Sensor gauge (or credit/business card)
 
 ***
 ### Set up Slic3r initially
@@ -23,16 +29,20 @@ At first startup a Setup Wizard will occur and guide you through the basic setti
 5. Choose the temperature for the Filament you are using 190°(PLA) or 220°(ABS) - we will tweak this later
 6. If you have a bed, set the bed Temperature to 60°(PLA) or 110(ABS)
 
-To get a rough estimate at the needed Nozzletemperature needed go In your controlsoftware
-
 Your Printer is now very roughly set up and you should be able to print
 
 ***
 ### Finetuning
+#### Requirements
+- You are able to print with your rough setup
+- Download the Calibration Files:
+[Heattower](http://www.thingiverse.com/download:3237501)
+[General Purpose 20mm Cube](http://www.thingiverse.com/download:17274)
+
 
 #### Filamentsettings
 
-##### Diameter
+##### Filament Diameter
 - Get Your Caliphers and measure the thickness of your Filament
 - move roughly ~20 centimeters further and measure again
 - repeat this set 4 Times so you have 5 Values and 1m of measured Filament. The values could for example be: (1.72mm; 1.74mm; 1.73mm; 1.71mm; 1.77mm)
@@ -48,6 +58,8 @@ Your Printer is now very roughly set up and you should be able to print
 ```
 - Take the result (in this Example 1.734) and put it into your Filament Settings.
 
+##### Extrusion Multiplier
+
 ##### Temperature
 
  This part is a Work in progress! no guarantee!
@@ -55,7 +67,7 @@ Your Printer is now very roughly set up and you should be able to print
 For temperature settings you should first get the recommended temperature range from your supplyer.  
 In this example we use PLA with a recommended Temperature range of 180-200°  
 
-- Get the [Heattower](http://www.thingiverse.com/download:3237501) stl File
+- Get the stl File
 - Put it in Slic3r
 - Go to Print Settings. Choose the following Settings:
 ``` cfg
