@@ -124,7 +124,8 @@ Tips:
 - Switch to expert mode
 - Download the calibration files:  
 [Speedpillar.stl](http://www.thingiverse.com/download:3246074)  
-[Retraction_Twins.stl](http://www.thingiverse.com/download:3246195)  
+[Retraction_Twins.stl](http://www.thingiverse.com/download:3246195) 
+[overhang.stl](http://www.thingiverse.com/download:3247066) 
 
 #### Speed
 Once the printer is reliably producing good quality prints it may be desirable to increase the speed. Doing this provides several benefits, the most obvious of which is that the results are produced quicker, but also faster print times can be utilised in producing more layers, i.e. lower layer height, thus improving perceived print quality. An additional benefit is that a faster travel movement, between extrusions, can reduce the effects of oozing.
@@ -188,5 +189,15 @@ The best value is the minimum amount required to stop oozing/leaking/stringing
 *Bowden setups might need a little more retraction as the filament will act like a spring in the bowden tube.
 
 #### Max Overhang and Support material generation
+It is in general good to know how much overhang you can print with and what the support treshold should be. This varies from materieal to material and also with layerheights
 
+1. Print Overhang.stl with the following Settings:
+```
+Infill: 20%
+Perimeters: 3
+Top layers: 3
+Bottom Layers: 3
+```
+2. Afterwards you can look at which overhang your printer starts to fail. set the support treshold in slicer below that treshold.
+- It is recommended to have cooling enabled!
 #### Bridging
