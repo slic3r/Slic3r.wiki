@@ -125,4 +125,9 @@ Tips:
 
 #### Speed
 Once the printer is reliably producing good quality prints it may be desirable to increase the speed. Doing this provides several benefits, the most obvious of which is that the results are produced quicker, but also faster print times can be utilised in producing more layers, i.e. lower layer height, thus improving perceived print quality. An additional benefit is that a faster travel movement, between extrusions, can reduce the effects of oozing.
+
+- For speed it is recommended to first adjust the travelspeed. Increment it slowly up until you can see errors and/or are not comfortable with anymore. Then take a value that is 10-20% lower.
+- Always choose a reasonable low homing speed as the printhead will bash into the endstops and might damage them over time!
+- It is also important to know that speed is limited by hardware setup, temperature *and* Data transfer. If the Hardware is capable enough you might switch to printing from *a good and fast high class rating* SD card as you might print up to 60% faster ;)  (video [here](https://youtu.be/SBZ7MfvAsGc) )
+
 ##### Perimeters
