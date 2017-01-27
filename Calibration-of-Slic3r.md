@@ -23,6 +23,7 @@ Make sure that the following steps are fulfilled *before* trying to tweak Slic3r
 ***
 ### Set up Slic3r initially
 At first startup a Setup Wizard will occur and guide you through the basic settings. The most steps will be self explanatory but we will include them for completeness. 
+
 1. Choose your G-code flavour. This should match your firmware. If you have a Smoothieboard for example, choose "Smoothieware"  
 1. Set up your bed size (in mm)  
 1. Choose your nozzle diameter - Do not measure around. Just put in the value you bought it with  
@@ -133,6 +134,7 @@ Once the printer is reliably producing good quality prints it may be desirable t
 - It is also important to know that speed is limited by hardware setup, temperature *and* Data transfer. If the Hardware is capable enough you might switch to printing from *a good and fast high class rating* SD card as you might print up to 60% faster ;)  ( [video here](https://youtu.be/SBZ7MfvAsGc) )
 
 ##### Perimeters
+
 1. start printing the speedpillar.stl with the following settings
 ```
 Layers and Perimeters:
