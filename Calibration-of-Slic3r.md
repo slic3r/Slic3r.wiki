@@ -38,8 +38,8 @@ Your Printer is now very roughly set up and you should be able to print
 - You are able to print with your rough setup
 - Switch to expert mode
 - Download the calibration files:  
-[Heattower](http://www.thingiverse.com/download:3237501)  
-[General Purpose 20mm Cube](http://www.thingiverse.com/download:17274)  
+[Heattower.stl](http://www.thingiverse.com/download:3237501)  
+[20-mm box.stl](http://www.thingiverse.com/download:3246073)  
 
 - Do this finetuning for every manufacturer/material you want to use for best results You will see why on the "temperature" part
  
@@ -121,7 +121,7 @@ Tips:
 - You are able to print in reasonable quality after your "Basic Tuning"
 - Switch to expert mode
 - Download the calibration files:  
-[Speedtest]()  
+[Speedpillar.stl](http://www.thingiverse.com/download:3246074)  
 
 #### Speed
 Once the printer is reliably producing good quality prints it may be desirable to increase the speed. Doing this provides several benefits, the most obvious of which is that the results are produced quicker, but also faster print times can be utilised in producing more layers, i.e. lower layer height, thus improving perceived print quality. An additional benefit is that a faster travel movement, between extrusions, can reduce the effects of oozing.
