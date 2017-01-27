@@ -93,7 +93,7 @@ Here are two exaples:
 ![white heat tower](http://thingiverse-production-new.s3.amazonaws.com/renders/96/e3/5c/55/3d/491730c03f3cd431ee343f3425c278dc_display_large.jpg)
 ![brown heat tower](http://thingiverse-production-new.s3.amazonaws.com/renders/66/5b/99/36/76/cbd49ff4089968bef2847d5542caef73_display_large.jpg)
 
-Try to separate the layers by breaking them off. The area with the best layer adhesion AND best Visuals is your perfect temperature for this particular speed and material.
+Try to separate the layers by breaking them off. The area with the best layer adhesion AND best Visuals is your perfect temperature for this particular speed and material. Usually the higher the Temparature the better the adhesion so you can also just take the highest, good looking Temperature.
 
 In the examples you can also see why its important to do this with every material/Manufacturer: The filaments tend to have different ideal Temperatures.
 
