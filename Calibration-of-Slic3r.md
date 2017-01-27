@@ -87,7 +87,7 @@ Infill:
 Speed:
 - Perimeters: 40 mm/s 
 ``` 
-Start Printing the object. whenever you see a indentation (every 5 mm) lower your temperature by 10 degrees.
+Start Printing the object. whenever you see a indentation (every 5 mm) lower your temperature by 5 degrees.
 Stop the print when your nozzle starts to print out enough Filament (as in the Example shown) or The print quality decreases again
 Here are two exaples:
 ![white heat tower](http://thingiverse-production-new.s3.amazonaws.com/renders/96/e3/5c/55/3d/491730c03f3cd431ee343f3425c278dc_display_large.jpg)
@@ -96,6 +96,8 @@ Here are two exaples:
 Try to separate the layers by breaking them off. The area with the best layer adhesion AND best Visuals is your perfect temperature for this particular speed and material. Usually the higher the Temparature the better the adhesion so you can also just take the highest, good looking Temperature.
 
 If you dont reach your perfect temperature with one heatcube you can print another one starting with the last temperature
+
+You may also print another heattower, start by 5 degrees over your "perfect" temperature and decrease it by 1° steps. then choose a temperatue 2-3 degrees under the "too hot" temperature
 
 In the examples you can also see why its important to do this with every material/Manufacturer: The filaments tend to have different ideal Temperatures.
 
