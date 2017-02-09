@@ -3,25 +3,25 @@
 **Language:** C++
 **Difficulty:** Easy-Medium
 
-Implement a parser for conditional and arithmetic expressions within custom G-code. #3390
+Implement a grammar parser for conditional and arithmetic expressions within custom G-code, maybe using Boost.Spirit or some other library. #3390
 
 ***
 
 ### Port the GUI to C++
 
-**Language:** C++
+**Language:** C++/wxWidgets
 **Difficulty:** Easy
 
-The GUI is coded in Perl using wxWidgets. The wxWidgets API is almost identical between Perl and C++. There are a couple things where we use the dynamic features of Perl which are trickier and interesting to port in C++.
+The GUI is currently coded in Perl using wxWidgets and our goal is to have it ported to C++. The wxWidgets API is almost identical between Perl and C++, so it's an easy task. There are a couple things where we use the dynamic features of Perl which are trickier and interesting to port.
 
 ***
 
-### Implement a better nesting algorithm
+### Port the SVGNest library to C++
 
 **Language:** C++
 **Difficulty:** Easy
 
-This can be done by porting SVGNest to C++. #3237
+The SVGNest library provides an algorithm for polygon nesting. It's written in JavaScript and a C++ port of it would improve Slic3r's auto-arrange feature. #3237
 
 ***
 
