@@ -50,6 +50,9 @@ bootstrap.bat mingw
 b2 toolset=gcc link=static runtime-link=static variant=release
 ````
 
+## Getting the Perl module dependencies
+For Strawberry Perl 5.24.0 (32bit) and 5.18.3 (64bit), there is an archive of the local-lib directory, which speeds things up markedly and avoids some common issues with building dependencies: https://bintray.com/lordofhyphens/Slic3r/Slic3r_Dependencies/Dependencies-1.3.0-dev
+
 # Getting the Slic3r source
 The best way for getting the source is to install git so that you can stay up-to-date easily.
 
