@@ -7,7 +7,8 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * Unsupported perimeters **shall** be defined as having `overhang_percentage` or more of the perimeter 
       width that does not have another extrusion type directly below.
     * `overhang_percentage` **shall** default to 60% (0.6) in the configuration.
-* If `support_bridges` == False, support **shall not** be generated for bridging areas.
+* If `bed_support_only` == True, `support_material_enable` **shall** be set to False for all areas that do not have a clear, unobstructed vertical path to the printbed.
+* If `support_bridges` == False, `support_material_enable` **shall** be set to False for bridging areas.
     * Bridging areas are defined as an area bounded by an perimeter loop with a straight unsupported segment adjacent to another segment in the same loop that is not unsupported.
 * The distance from the top of the support to the bottom of the supported structure **shall** be defined as `contact_distance_z`.
     * `contact_distance_z` represents the real gap between the top of the generated support and the desired bottom of the above (bridging) layer.
