@@ -7,6 +7,7 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * Unsupported perimeters **shall** be defined as having `overhang_percentage` or more of the perimeter 
       width that does not have another extrusion type directly below.
     * `overhang_percentage` **shall** default to 60% (0.6) in the configuration.
+    * Only exterior faces of the model **shall** 
 * The distance from the top of the support to the bottom of the supported structure **shall** be defined as `contact_distance_z`.
     * `contact_distance_z` represents the real gap between the top of the generated support and the desired bottom of the above (bridging) layer.
     * `contact_distance_z` of 0 is useful for soluable supports.
@@ -17,3 +18,5 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * `maximum_support_layer_height` **shall** have a default value equal to `nozzle_diameter` * 0.8.
 * Intermediate support material **shall** be drawn at a space density of `support_density`.
     * `support_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
+* Support material contact area **shall** be drawn at a space density of `contact_density`.
+    * `contact_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
