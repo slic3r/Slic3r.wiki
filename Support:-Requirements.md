@@ -1,4 +1,4 @@
-Stub page to capture the general and specific requirements for printing support material.
+## Support Material Generation Requirements
 Every statement with a bolded **shall** or **shall not** represents a testable requirement.
 
 * Support material contact area with printbed **shall** be drawn with minimum length `min_length` and a minimum defined width `min_width`.
@@ -25,3 +25,8 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * `contact_density` **shall** default to a value of 0.3
 * Support material contact area **shall** drawn with a minimal length and minimal width.
 * Support material **shall not** be drawn within a separation distance `contact_distance_xy` from the model faces.
+
+***
+
+## Commentary area
+**Please leave notes/commentary on the requirements written above here.**
