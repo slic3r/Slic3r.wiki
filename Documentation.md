@@ -38,3 +38,7 @@
 * [Running perl and slic3r from a single shortcut](http://forums.reprap.org/read.php?263,140251)
 * [Installing Slic3r on Raspberry Pi](http://entropyprojects.blogspot.it/2012/08/slic3r-on-raspberry-pi.html)
 * [French unofficial documentation](https://github.com/Xav83130/Slic3r-PDF)
+
+
+## Requirements (Design documents)
+* https://github.com/alexrj/Slic3r/wiki/Support:-Requirements
