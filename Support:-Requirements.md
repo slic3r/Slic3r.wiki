@@ -1,7 +1,7 @@
 Stub page to capture the general and specific requirements for printing support material.
 Every statement with a bolded **shall** or **shall not** represents a testable requirement.
 
-* Support material contact area with printbed **shall** have a minimum length and a minimum defined width.
+* Support material contact area with printbed **shall** be drawn with minimum length `min_length` and a minimum defined width `min_width`.
     * Support material generation **shall** adhere to the minimum and maximum widths.
 * Support material **shall** be generated for all areas that contain unsupported perimeters, if `support_material_enable` == True for that area.
     * Unsupported perimeters **shall** be defined as having `overhang_percentage` or more of the perimeter 
@@ -20,3 +20,5 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * `support_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
 * Support material contact area **shall** be drawn at a space density of `contact_density`.
     * `contact_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
+* Support material contact area **shall** drawn with a minimal length and minimal width.
+* Support material **shall not** be drawn within a separation distance `contact_distance_xy` from the model faces.
