@@ -19,9 +19,9 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * `maximum_support_layer_height` **shall** have a default value equal to `nozzle_diameter` * 0.8.
 * Intermediate support material **shall** be drawn at a space density of `support_density`.
     * `support_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
-    * `support_density` shall default to a value of 0.3
+    * `support_density` **shall** default to a value of 0.3
 * Support material contact area **shall** be drawn at a space density of `contact_density`.
     * `contact_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
-    * `contact_density` shall default to a value of 0.3
+    * `contact_density` **shall** default to a value of 0.3
 * Support material contact area **shall** drawn with a minimal length and minimal width.
 * Support material **shall not** be drawn within a separation distance `contact_distance_xy` from the model faces.
