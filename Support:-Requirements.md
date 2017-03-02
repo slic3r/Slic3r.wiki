@@ -1,7 +1,7 @@
 ## Support Material Generation Requirements
-Every statement with a bolded **shall** or **shall not** represents a testable requirement.
+Every statement with a bolded **shall** or **shall not** represent a testable requirement.
 
-* Support material contact area with printbed **shall** be drawn with minimum length `min_length` and a minimum defined width `min_width`.
+* Support material contact area with printbed **shall** be drawn with a minimum length `min_length` and a minimum width `min_width`.
     * Support material generation **shall** adhere to the minimum and maximum widths.
 * Support material **shall** be generated for all areas that contain unsupported perimeters, if `support_material_enable` == True for that area.
     * Unsupported perimeters **shall** be defined as having `overhang_percentage` or more of the perimeter 
@@ -12,7 +12,7 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
     * Bridging areas are defined as an area bounded by an perimeter loop with a straight unsupported segment adjacent to another segment in the same loop that is not unsupported.
 * The distance from the top of the support to the bottom of the supported structure **shall** be defined as `contact_distance_z`.
     * `contact_distance_z` represents the real gap between the top of the generated support and the desired bottom of the above (bridging) layer.
-    * `contact_distance_z` of 0 is useful for soluable supports.
+    * `contact_distance_z` of 0 is useful for soluble supports.
     * Note: `contact_distance_z` + `nozzle_diameter` is the distance from the top of the bridging layer to the top of the support.
 * The bottom interface of support material with another extrusion beneath it **shall** be separated by a distance of `bottom_interface_z` from the top of the underlying extrusion.
     * `bottom_interface_z` values are to promote removal of support base from another printed layer.
@@ -31,3 +31,6 @@ Every statement with a bolded **shall** or **shall not** represents a testable r
 
 ## Commentary area
 **Please leave notes/commentary on the requirements written above here.**
+
+"Support material generation **shall** adhere to the minimum and maximum widths."
+For this point, is maximum width optional? there is no reference to it in the requirements other than this mention.
