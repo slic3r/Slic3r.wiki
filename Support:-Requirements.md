@@ -2,7 +2,7 @@
 Every statement with a bolded **shall** or **shall not** represent a testable requirement.
 
 * Support material contact area with printbed **shall** be drawn with a minimum length `min_length` and a minimum width `min_width`.
-    * Support material generation **shall** adhere to the minimum and maximum widths.
+    * Support material **shall not** be drawn outside of the contact area in XY. 
 * Support material **shall** be generated for all areas that contain unsupported perimeters, if `support_material_enable` == True for that area.
     * Unsupported perimeters **shall** be defined as having `overhang_percentage` or more of the perimeter 
       width that does not have another extrusion type directly below.
@@ -32,5 +32,6 @@ Every statement with a bolded **shall** or **shall not** represent a testable re
 ## Commentary area
 **Please leave notes/commentary on the requirements written above here.**
 
-"Support material generation **shall** adhere to the minimum and maximum widths."
+* "Support material generation **shall** adhere to the minimum and maximum widths." 
 For this point, is maximum width optional? there is no reference to it in the requirements other than this mention.
+    * Good catch, reworded to be what I meant.
