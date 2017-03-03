@@ -42,24 +42,7 @@ To instead install the Slic3r dependencies as root, execute the following steps:
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    sudo cpan App::cpanminus
-    sudo perl Build.PL
-    sudo perl Build.PL --gui
-
-## Installing Slic3r dependencies as non-root
-To install the Slic3r dependencies as non-root (many people prefer not to touch their system directories), first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
-
-    perl Makefile.PL --bootstrap
-    make test && make install
-    echo 'eval $(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)' >> ~/.bashrc
-    cd
-    source ~/.bashrc
-
-Your environment is now set up for installing perl modules under ``~/perl5/`` (the above instructions assume you are using ``/bin/bash`` as your shell, please see the local::lib [documentation](http://search.cpan.org/dist/local-lib/lib/local/lib.pm) for csh/zsh instructions). Next, execute the following commands to install the Slic3r dependencies:
-
-    git clone git://github.com/alexrj/Slic3r
-    cd Slic3r
-    cpan App::cpanminus
+    sudo cpan local::lib
     perl Build.PL
     perl Build.PL --gui
 
@@ -71,5 +54,4 @@ An easy way to update only your locally installed modules is to parse the output
 ## Troubleshooting
 * If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
 * If the build still fails, install the dependencies manually. This should fix issues with newer OS X versions.
-
-   
+* Consider using perlbrew https://perlbrew.pl/
