@@ -24,6 +24,7 @@ Every statement with a bolded **shall** or **shall not** represent a testable re
 * Support material contact area **shall** be drawn at a space density of `contact_density`.
     * `contact_density` is a ratio from 0.0 (no intermediate support) to 1.0 (solid intermediate support).
     * `contact_density` **shall** default to a value of 0.3
+* The bottom interface of support material in direct contact with the printbed **shall** be drawn at a contact density of 1.0.
 * Support material contact area **shall** drawn with a minimal length and minimal width.
 * Support material **shall not** be drawn within a separation distance `contact_distance_xy` from the model faces.
 
