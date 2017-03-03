@@ -36,3 +36,8 @@ Every statement with a bolded **shall** or **shall not** represent a testable re
 * "Support material generation **shall** adhere to the minimum and maximum widths." 
 For this point, is maximum width optional? there is no reference to it in the requirements other than this mention.
     * Good catch, reworded to be what I meant.
+* Support material contact area with printbed **shall** be drawn with a minimum length `min_length`, a minimum width `min_width`, and a minimum area `min_area`.
+* "* Support material **shall not** be drawn outside of the contact area in XY. " 
+Doesn't that preclude leaning support structures?  
+* Support material contact area **shall** drawn with a minimal length, minimal width, and minimal area.
+* Support material contact area **shall** support an optional brim.
