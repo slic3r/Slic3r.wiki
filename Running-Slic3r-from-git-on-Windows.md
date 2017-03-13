@@ -15,6 +15,8 @@ At the time of writing we recommend Strawberry Perl 5.18 as it currently avoids 
 ## Strawberry Perl
 * Download a copy from http://strawberryperl.com/ Select version 5.18.
 * Install it, following the on screen instruction. Basically that means keep clicking Next.
+* Download https://bintray.com/lordofhyphens/Slic3r/download_file?file_path=strawberry-5.18-gcc-4.9.7z and extract it over where you installed Strawberry Perl (usually C:\).
+    * This is necessary because Strawberry 5.18 has an unsupported version of GCC, yet it is the newest version of 64-bit perl that doesn't have a bug that causes program hangs.
 * Now your command prompt is loaded with Perl. You start the command prompt with...
   * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
   * Press `Win+R`, type `cmd`, then Enter.
