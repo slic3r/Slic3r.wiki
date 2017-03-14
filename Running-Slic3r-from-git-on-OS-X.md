@@ -1,5 +1,7 @@
 This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
 
+The perl install via perlbrew instructions are what the OSX build server uses.
+
 ## Installing the necessary command line tools
 There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID.
 
@@ -14,6 +16,36 @@ One option is to install the full, graphical Xcode IDE (version 4.3 or later), w
 Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
+
+### Installing Perl (via Perlbrew)
+
+* Install perlbrew: `\curl -L https://install.perlbrew.pl | bash`
+    * Copy the `source` statement given to you by perlbrew's output to your ~/.bash_profile
+    * Close and reopen the terminal.
+* Compile Perl
+    * `perlbrew install perl-5.24.0 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.0`
+    * `perlbrew switch threaded-perl-5.24.0`
+
+
+### Build Boost
+* Download Boost 1.59 from http://www.boost.org/users/history/version_1_59_0.html - use the unix download. 
+* Extract to `~/boost_1_59`.
+    * `cd ~/boost_1_59`
+    * `./bootstrap.sh`
+    * `./b2 link=static runtime-link=static variant=release`
+* Wait.
+
+### Building Slic3r
+* Run the following instructions:
+````
+    git clone git://github.com/alexrj/Slic3r
+    cd Slic3r
+    BOOST_DIR=~/boost_1_59 SLIC3R_STATIC=1 perl Build.PL
+    perl Build.PL --gui
+````
+* Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
+
+# (Old instructions)
 
 ### OSX 10.9 Maverick
 
