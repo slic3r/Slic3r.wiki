@@ -23,9 +23,18 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
     * Copy the `source` statement given to you by perlbrew's output to your ~/.bash_profile
     * Close and reopen the terminal.
 * Compile Perl
-    * `perlbrew install perl-5.24.0 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.0`
-    * `perlbrew switch threaded-perl-5.24.0`
-
+    * OSX 10.12 (MacOS Sierra or higher)
+         * Use the following command line setup:
+````
+PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common -DPERL_DARWIN -fno-strict-aliasing -pipe -fstack-protector" \
+-Dccdlflags="-mmacosx-version-min=10.12" \
+-Dldflags="-mmacosx-version-min=10.12 -fstack-protector" \
+-Dlddlflags="-mmacosx-version-min=10.12 -bundle -undefined dynamic_lookup -fstack-protector"' \
+perlbrew install perl-blead --thread --64all -j 2 --as threaded-perl-blead --force
+````
+    * OSX 10.7-10.11
+        * Install perl`perlbrew install perl-5.24.0 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.0`
+    * Switch to the built perl: `perlbrew switch <perl name>`
 
 ### Build Boost
 * Download Boost 1.59 from http://www.boost.org/users/history/version_1_59_0.html - use the unix download. 
