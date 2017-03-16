@@ -24,7 +24,7 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
     * Close and reopen the terminal.
 * Compile Perl
     * OSX 10.12 (MacOS Sierra or higher)
-         * Use the following command line setup:
+         * Use the following command line setup: (paste into command line)
 ````
 PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common -DPERL_DARWIN -fno-strict-aliasing -pipe -fstack-protector" \
 -Dccdlflags="-mmacosx-version-min=10.12" \
