@@ -105,7 +105,7 @@ sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Math-ConvexHull-MonotoneChain perl-ExtUtils-XSpp \
     perl-ExtUtils-CppGuess perl-ExtUtils-Typemaps-Default \
     perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
-    perl-Text-Diff perl-Module-Build-WithXSpp
+    perl-Text-Diff perl-Module-Build-WithXSpp /usr/bin/cpan
 ````
 ```` bash
 sudo cpan
