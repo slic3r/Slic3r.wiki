@@ -37,9 +37,9 @@ perlbrew install perl-blead --thread --64all -j 2 --as threaded-perl-blead --for
     * Switch to the built perl: `perlbrew switch <perl name>`
 
 ### Build Boost
-* Download Boost 1.59 from http://www.boost.org/users/history/version_1_59_0.html - use the unix download. 
-* Extract to `~/boost_1_59`.
-    * `cd ~/boost_1_59`
+* Download the latest Boost (1_63?) from http://www.boost.org/users/download/ 
+* Extract somewhere (e.g. in `~/boost_1_63`).
+    * `cd ~/boost_1_63`
     * `./bootstrap.sh`
     * `./b2 link=static runtime-link=static variant=release`
 * Wait.
@@ -49,7 +49,7 @@ perlbrew install perl-blead --thread --64all -j 2 --as threaded-perl-blead --for
 ````
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    BOOST_DIR=~/boost_1_59 SLIC3R_STATIC=1 perl Build.PL
+    BOOST_DIR=~/boost_1_63 SLIC3R_STATIC=1 perl Build.PL
     perl Build.PL --gui
 ````
 * Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
