@@ -1,9 +1,7 @@
-This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
+This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/) or the automated builds available from [dl.slic3r.org/dev](http://dl.slic3r.org/dev/).
 
-The perl install via perlbrew instructions are what the OSX build server uses.
-
-## Installing the necessary command line tools
-There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID.
+## Installing the necessary command line development tools
+There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID. The following instructions might be slightly outdated but you'll find instructions and tutorials on the web.
 
 ### Installing Xcode + Command Line Tools
 One option is to install the full, graphical Xcode IDE (version 4.3 or later), which includes an option to install the necessary command line tools:
@@ -19,22 +17,19 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 ### Installing Perl (via Perlbrew)
 
-* Install perlbrew: `\curl -L https://install.perlbrew.pl | bash`
+We recommend using perlbrew, which install a custom perl instance in your userland space, without touching the system perl which isn't generally a good idea.
+
+* Install perlbrew: `curl -L https://install.perlbrew.pl | bash`
     * Copy the `source` statement given to you by perlbrew's output to your ~/.bash_profile
     * Close and reopen the terminal.
-* Compile Perl
-    * OSX 10.12 (MacOS Sierra or higher)
-         * Use the following command line setup: (paste into command line)
-````
-PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common -DPERL_DARWIN -fno-strict-aliasing -pipe -fstack-protector" \
--Dccdlflags="-mmacosx-version-min=10.12" \
--Dldflags="-mmacosx-version-min=10.12 -fstack-protector" \
--Dlddlflags="-mmacosx-version-min=10.12 -bundle -undefined dynamic_lookup -fstack-protector"' \
-perlbrew install perl-blead --thread --64all -j 2 --as threaded-perl-blead --force
-````
+* Compile perl
+    * OSX 10.12 (MacOS Sierra)
+         * Use this command line: `
+PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common -DPERL_DARWIN -fno-strict-aliasing -pipe -fstack-protector" -Dccdlflags="-mmacosx-version-min=10.12" -Dldflags="-mmacosx-version-min=10.12 -fstack-protector" -Dlddlflags="-mmacosx-version-min=10.12 -bundle -undefined dynamic_lookup -fstack-protector"' perlbrew install perl-blead --thread --64all -j 2 --as threaded-perl-blead --force`
+        * Switch to the built perl: `perlbrew switch threaded-perl-blead`
     * OSX 10.7-10.11
-        * Install perl`perlbrew install perl-5.24.0 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.0`
-    * Switch to the built perl: `perlbrew switch <perl name>`
+        * Use this command line: `perlbrew install perl-5.24.1 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.1`
+        * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
 
 ### Build Boost
 * Download the latest Boost (1_63?) from http://www.boost.org/users/download/ 
