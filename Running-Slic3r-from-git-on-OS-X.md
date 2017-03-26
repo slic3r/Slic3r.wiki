@@ -33,8 +33,8 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
 
 ### Build Boost
 * Download the latest Boost (1_63?) from http://www.boost.org/users/download/ 
-* Extract somewhere (e.g. in `~/boost_1_63`).
-    * `cd ~/boost_1_63`
+* Extract somewhere (e.g. in `~/boost_1_63_0`).
+    * `cd ~/boost_1_63_0`
     * `./bootstrap.sh`
     * `./b2 link=static runtime-link=static variant=release`
 * Wait.
@@ -44,7 +44,7 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
 ````
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    BOOST_DIR=~/boost_1_63 SLIC3R_STATIC=1 perl Build.PL
+    BOOST_DIR=~/boost_1_63_0 SLIC3R_STATIC=1 perl Build.PL
     perl Build.PL --gui
 ````
 * Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
