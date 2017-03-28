@@ -10,10 +10,18 @@ Citrus Perl installs cleanly into a standalone folder and won't touch the Window
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 
-At the time of writing we recommend Strawberry Perl 5.18 as it currently avoids a [known bug](https://github.com/alexrj/Slic3r/issues/3561) in Slic3r on 64-bit systems.
+Because of a [known issue](https://github.com/alexrj/Slic3r/issues/3561) that is a combination of newer gcc versions, SJLJ exceptions, and Perl exceptions, use the following custom Strawberry Perl build that packages GCC 6.3.0 using SEH exceptions. If using 32-bit, then use regular Strawberry Perl instead. 
 
-## Strawberry Perl
-* Download a copy from http://strawberryperl.com/ Select version 5.18.
+## Slic3r Perl
+* Download [Slic3r Perl](https://bintray.com/lordofhyphens/Slic3r/download_file?file_path=slic3r-perl-5.24.1.4-64bit.msi).
+* Install it, following the on screen instruction. Basically that means keep clicking Next.
+* Now your command prompt is loaded with Perl. You start the command prompt with...
+  * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
+  * Press `Win+R`, type `cmd`, then Enter.
+  * For Vista/Windows 7: open the Start menu, type `cmd` in the search box, then Enter.
+
+## Strawberry Perl (32-bit only)
+* Download Strawberry Perl 5.24 (or newer) from http://strawberry.com
 * Install it, following the on screen instruction. Basically that means keep clicking Next.
 * Now your command prompt is loaded with Perl. You start the command prompt with...
   * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
@@ -42,15 +50,18 @@ Now continue with the installing dependencies section.
 
 # Installing the dependencies
 ## Installing the Boost libraries
-# Slic3r is known to work with [Boost 1.59.0](https://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.7z/download). 1.61.0 changed things and thus the build instructions do not work for it. 
-Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_59_0. Run the following instructions from the Perl command prompt 
+# Slic3r is known to work with [Boost 1.63.0](https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.7z/download). 
+
+Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_63_0. Run the following instructions from the Perl command prompt 
 ````
-cd C:\dev\boost_1_59_0
-bootstrap.bat mingw
+cd C:\dev\boost_1_63_0
+bootstrap.bat gcc
 b2 toolset=gcc link=static runtime-link=static variant=release
 ````
 
 ## Getting the Perl module dependencies
+For our custom Perl package of 5.24, use [the prebuilt dependency archive](https://bintray.com/lordofhyphens/Slic3r/download_file?file_path=slic3r-perl-dependencies-5.24.0-win-seh-gcc6.3.0-x64.7z). It includes wxWidgets 3.1.0, because wxWidgets 3.0.2 does not build with newer GCC versions. See [[Building wxWidgets 3.1.0]] for more information about custom-building wxWidgets if you *really* want to build it yourself.
+
 For Strawberry Perl 5.24.0 (32bit) and 5.18.3 (64bit), there is an archive of the local-lib directory, which speeds things up markedly and avoids some common issues with building dependencies: https://bintray.com/lordofhyphens/Slic3r/Slic3r_Dependencies/Dependencies-1.3.0-dev
 
 # Getting the Slic3r source
