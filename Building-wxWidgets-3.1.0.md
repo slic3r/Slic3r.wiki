@@ -6,7 +6,7 @@ Note: This has only been tested on Windows. On OSX or Linux, you may be required
 1. Depending on your OS, do (i) or Pii):
     1. Linux/OSX: run a shell: eval "$(perl -Mlocal::lib=/path/to/slic3r/local-lib)"
     1. Windows: run in Powershell (do the rest of the work from this shell): Invoke-Expression "$(perl -Mlocal::lib=/path/to/slic3r/local-lib)"
-* NOTE: Run the above in every shell you are going to use this workaround in, it's very important to not wreck your system libraries
+    * NOTE: Run the above in every shell you are going to use this workaround in, it's very important to not wreck your system libraries
 1. cd /path/to/alien-wxwidgets-3.1.0
 1. perl Build.PL 
 1. perl Build
