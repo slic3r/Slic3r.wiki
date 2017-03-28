@@ -50,7 +50,7 @@ Now continue with the installing dependencies section.
 
 # Installing the dependencies
 ## Installing the Boost libraries
-# Slic3r is known to work with [Boost 1.63.0](https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.7z/download). 
+# Slic3r is known to work with [Boost 1.63.0](https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.7z/download). Note: Dev version prior to 27/03/2017 worked ok with boost 1_59_0. If you have that installed, you need to erase the folder c:\dev\boost_1.59_0\ and then install and compile the new boost libraries, following the next instructions
 
 Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_63_0. Run the following instructions from the Perl command prompt 
 ````
@@ -82,9 +82,11 @@ There are also several alternatives:
 Open a command prompt and move to the directory where you want to create a Slic3r working copy.
 Then issue this command: `git clone git://github.com/alexrj/Slic3r.git` or `git clone http://github.com/alexrj/Slic3r.git`
 It will create a `Slic3r` directory in the current position. Issue `git checkout stable` to switch to the stable branch (fewer changes).
+Note: the custom perol package seems to not have cpanm. at then moment of executeing the `git clone git://github.com/alexrj/Slic3r.git` you will get a message about that, follow the instructions to install cpanminus and continue again
 
 
 # Building Slic3r
+* After getting the sources, you will have a slic3r folder created, inside this floder extract the content of prebuilt dependency archive, and then continue with next step. Dont try to build the GUI without this dependencies, it wont work
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the build process to verify the dependence installed:
 ```
