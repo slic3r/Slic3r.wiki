@@ -3,6 +3,7 @@
 ## Official documentation
 
 * [Slic3r Manual](http://manual.slic3r.org/) – work in progress by Gary Hodgson
+* [[Internals Notes|Internals]] - Collected notes on Slic3r internals/code architecture.
 * [[Frequently Asked Questions|FAQ]]
 * [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options (obsolete)
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage
