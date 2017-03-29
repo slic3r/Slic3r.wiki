@@ -6,11 +6,7 @@
    * Default values
 * https://github.com/alexrj/Slic3r/blob/master/slic3r.pl#L250
    * Usage instructions for CLI
-* https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/GUI/Tab.pm
-   * GUI panel that drives the different config tabs. 
-   * https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/GUI/Tab.pm#L853 <-- filament tab
-   * https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/GUI/Tab.pm#L457 <-- print settings tab
-* https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/Config.pm
+* https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/PresetEditor.pm
    * GUI validation routines
 
 
