@@ -41,3 +41,4 @@ For this point, is maximum width optional? there is no reference to it in the re
 Doesn't that preclude leaning support structures?  
 * Support material contact area **shall** drawn with a minimal length, minimal width, and minimal area.
 * Support material contact area **shall** support an optional brim.
+* Support material **shall not** be generated without support material underneath it, unless it is at Z=0 (or rather, support can't start in mid air)
