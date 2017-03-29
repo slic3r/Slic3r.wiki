@@ -45,6 +45,19 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
     BOOST_DIR=~/boost_1_63_0 SLIC3R_STATIC=1 perl Build.PL
+````
+
+* If you are on MacOS X Sierra, run these commands:
+````
+PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacosx-version-min=10.12" LDFLAGS="-mmacosx-version-min=10.12" cpanm --local-lib local-lib Alien::wxWidgets -v --reinstall --configure-args="--wxWidgets-build=1 --wxWidgets-extraflags=\"--with-macosx-version-min=10.12 --disable-qtkit --disable-mediactrl --disable-webkit --disable-webview\" --wxWidgets-userpatch=$(pwd)/patch-wxwidgets-noquicktime.diff"
+````
+
+````
+PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alexrj/wxPerl/tarball/Experimental-Dev
+````
+
+* Install the other dependencies with:
+````
     perl Build.PL --gui
 ````
 * Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
