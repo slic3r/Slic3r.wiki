@@ -47,12 +47,10 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     BOOST_DIR=~/boost_1_63_0 SLIC3R_STATIC=1 perl Build.PL
 ````
 
-* If you are on MacOS X Sierra, run these commands:
+* If you are on MacOS X Sierra, run these two commands to install the patched wxWidgets modules:
 ````
 PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacosx-version-min=10.12" LDFLAGS="-mmacosx-version-min=10.12" cpanm --local-lib local-lib Alien::wxWidgets -v --reinstall --configure-args="--wxWidgets-build=1 --wxWidgets-extraflags=\"--with-macosx-version-min=10.12 --disable-qtkit --disable-mediactrl --disable-webkit --disable-webview\" --wxWidgets-userpatch=$(pwd)/patch-wxwidgets-noquicktime.diff"
-````
 
-````
 PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alexrj/wxPerl/tarball/Experimental-Dev
 ````
 
