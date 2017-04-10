@@ -21,7 +21,7 @@ Because of a [known issue](https://github.com/alexrj/Slic3r/issues/3561) that is
   * For Vista/Windows 7: open the Start menu, type `cmd` in the search box, then Enter.
 
 ## Strawberry Perl (32-bit only)
-* Download Strawberry Perl 5.24 (or newer) from http://strawberry.com
+* Download Strawberry Perl 5.24 (or newer) from http://strawberryperl.com/
 * Install it, following the on screen instruction. Basically that means keep clicking Next.
 * Now your command prompt is loaded with Perl. You start the command prompt with...
   * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
