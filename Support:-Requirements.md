@@ -46,3 +46,4 @@ Doesn't that preclude leaning support structures?
 * Support material contact area **shall** support an optional brim.
     * Not particularly germane to *support*, this is a brim requirement. 
 * Support material **shall not** be generated without support material underneath it, unless it is at Z=0 (or rather, support can't start in mid air)
+    * Revised to make it more clear and added above.
