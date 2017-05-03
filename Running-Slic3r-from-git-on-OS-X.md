@@ -46,6 +46,7 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     cd Slic3r
     BOOST_DIR=~/boost_1_63_0 SLIC3R_STATIC=1 perl Build.PL
 ````
+* If you encounter an error message saying that cpanm is missing, do not install it with the accompanied command (it would install cpanm into the system's perl distribution). Use this command instead: `perlbrew install-cpanm`
 
 * If you are on MacOS X Sierra, run these three commands to install the patched wxWidgets modules:
 ````
