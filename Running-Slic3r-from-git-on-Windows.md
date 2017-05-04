@@ -347,3 +347,13 @@ Lightly edited and adapted to Markdown by Joseph Lenox [@lordofhyphens](https://
     set BOOST_INCLUDEDIR=%BOOST_DIR%\
     set BOOST_LIBRARYDIR=%BOOST_DIR%\stage\x64\lib
     ````
+
+
+### XSGUI Notes
+
+wxWidgets - From Source
+* You need a copy of wx/setup.h in the general wxwidgets include dir. If building the library dlls, this will end up in `WXDIR/lib/gcc_dll/mswu/wx`. Copy everything in this dir to `WXDIR/include`.
+* Quickie wxWidgets build instructions (Assumes that gcc, g++, etc from slic3r-perl is in your PATH).
+    * Extract or clone archive of wxwidgets 3.1.0 to `WXWIN`
+    * `cd WXWIN\build\msw`
+    * Run: `mingw32-make.exe -f .\makefile.gcc SHARED=1 UNICODE=1 BUILD=release`
