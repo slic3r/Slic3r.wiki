@@ -15,15 +15,10 @@ Notes/instructions specific to a particlar Linux distribution are included as a 
 
 If you want to add instructions or suggest edits to this document, please create a [github issue](https://github.com/alexrj/Slic3r/issues).
 
-## About Branches
-There's two major branches of Slic3r -- stable and master.
-* [`stable`](https://github.com/alexrj/Slic3r/tree/stable) is mostly concerned with bugfixes, and should be suitable for everyone. It will not have the newest features in it (because they're less well-tested).
-* [`master`](https://github.com/alexrj/Slic3r) is the newest code in the repository; it is the "bleeding edge". Use this if you don't mind running into some bugs, but want to play with new features and fixes.
-
 ## Installing prerequsites
 
 ### Perl
-Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22, 5.24: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl. See below for Perlbrew-specific instructions. 95% of the time you will not need to use Perlbrew with modern distributions.
+Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22, 5.24: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl. See below for Perlbrew-specific instructions. Some distributions have brokens perls, so using perlbrew is always a good idea.
 
 
 ### General Libraries
