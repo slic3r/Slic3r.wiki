@@ -17,6 +17,7 @@
 * [ZSH Completion of Slic3r command line parameters]
 * [[Writing Post processing scripts for Slic3r|Writing-post-processing-scripts]]
 * [[Adding new GUI/CLI Options|Code:-Adding-new-option-to-GUI-CLI]]
+* [[Supported File Formats |Slic3r Supported File Formats]]
 
 (https://github.com/alexrj/Slic3r/blob/master/utils/zsh/README.markdown)
 * [[Multiple extruders]]
