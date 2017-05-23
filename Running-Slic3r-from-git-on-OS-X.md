@@ -30,6 +30,7 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     * OSX 10.7-10.11
         * Use this command line: `perlbrew install perl-5.24.1 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.1`
         * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
+        * Install cpanm: `perlbrew install-cpanm`
 
 ### Build Boost
 * Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
@@ -46,7 +47,6 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     cd Slic3r
     BOOST_DIR=~/boost_1_64_0 SLIC3R_STATIC=1 perl Build.PL
 ````
-* If you encounter an error message saying that cpanm is missing, do not install it with the accompanied command (it would install cpanm into the system's perl distribution). Use this command instead: `perlbrew install-cpanm`
 
 * If you are on MacOS X Sierra, run these commands to install the OpenSSL headers ([not shipped](https://lists.apple.com/archives/macnetworkprog/2015/Jun/msg00025.html) with MacOS X anymore) and the patched wxWidgets modules:
 ```
@@ -57,6 +57,8 @@ make  # this will fail but it's fine, go on
 sudo cp -r include/openssl /usr/local/include/
 cd ..
 rm -rf openssl-0.9.8zg
+
+cpanm --local-lib local-lib -f LWP::Protocol::https
 
 curl -O https://gist.githubusercontent.com/alexrj/c2de82c05f6006b49c5029fc78bcaa87/raw/778dec2692408334ef2b87818bf977ac6f9fd8ee/patch-wxwidgets-noquicktime.diff
 
