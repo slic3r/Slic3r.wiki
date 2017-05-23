@@ -56,7 +56,7 @@ cd openssl-0.9.8zg
 make  # this will fail but it's fine, go on
 sudo cp -r include/openssl /usr/local/include/
 cd ..
-rm -rf openssl-0.9.8zg
+rm -rf openssl-0.9.8zg*
 
 cpanm --local-lib local-lib -f LWP::Protocol::https
 
