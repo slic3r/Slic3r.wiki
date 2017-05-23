@@ -32,9 +32,9 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
         * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
 
 ### Build Boost
-* Download the latest Boost (1_63?) from http://www.boost.org/users/download/ 
-* Extract somewhere (e.g. in `~/boost_1_63_0`).
-    * `cd ~/boost_1_63_0`
+* Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
+* Extract somewhere (e.g. in `~/boost_1_64_0`).
+    * `cd ~/boost_1_64_0`
     * `./bootstrap.sh`
     * `./b2 link=static runtime-link=static variant=release`
 * Wait.
@@ -44,12 +44,20 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
 ````
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    BOOST_DIR=~/boost_1_63_0 SLIC3R_STATIC=1 perl Build.PL
+    BOOST_DIR=~/boost_1_64_0 SLIC3R_STATIC=1 perl Build.PL
 ````
 * If you encounter an error message saying that cpanm is missing, do not install it with the accompanied command (it would install cpanm into the system's perl distribution). Use this command instead: `perlbrew install-cpanm`
 
-* If you are on MacOS X Sierra, run these three commands to install the patched wxWidgets modules:
-````
+* If you are on MacOS X Sierra, run these commands to install the OpenSSL headers ([not shipped](https://lists.apple.com/archives/macnetworkprog/2015/Jun/msg00025.html) with MacOS X anymore) and the patched wxWidgets modules:
+```
+curl -O https://www.openssl.org/source/openssl-0.9.8zg.tar.gz
+tar -xvf openssl-0.9.8zg.tar.gz
+cd openssl-0.9.8zg
+make  # this will fail but it's fine, go on
+sudo cp -r include/openssl /usr/local/include/
+cd ..
+rm -rf openssl-0.9.8zg
+
 curl -O https://gist.githubusercontent.com/alexrj/c2de82c05f6006b49c5029fc78bcaa87/raw/778dec2692408334ef2b87818bf977ac6f9fd8ee/patch-wxwidgets-noquicktime.diff
 
 PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacosx-version-min=10.12" LDFLAGS="-mmacosx-version-min=10.12" cpanm --local-lib local-lib Alien::wxWidgets -v --reinstall --configure-args="--wxWidgets-build=1 --wxWidgets-extraflags=\"--with-macosx-version-min=10.12 --disable-qtkit --disable-mediactrl --disable-webkit --disable-webview\" --wxWidgets-userpatch=$(pwd)/patch-wxwidgets-noquicktime.diff"
