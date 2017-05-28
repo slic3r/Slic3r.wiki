@@ -204,19 +204,45 @@ I see we may ignore Thumbnails, Digital signatures, Protected content found in p
 
 ## Comments
 * Should I read all objects or the ones that are considered output in the build element? I am thinking about reading all objects from 3MF file and create instances for those only are found in build element.
+```
+so I think the best logic is to do some DWIM (Do What I Mean), and assume that if there are no defined instances at all, user wants to plate things in Slic3r, so it's fine to add a default instance for each object.  But if there are some instances defined it means the plate is already composed so we should only consider those
+```
+
 
 * Also there is a concern in components element in object element. How can I save those components in the ModelObject?. In other words how can I show that the components are part of the ModelObject or I should append each component object recursively to the parent object ModelVolumes.
+```
+so, regarding your second question (the one about components), we have no way to represent that an object is included in another object, and I think it's not interesting for us to expand our data structure for this until a proper usage case pops up.
+In this case I think we should read the referenced objects recursively by appending their volumes to each referencing object, thus duplicating/flattening that geometry
+```
 
 * As we see, Materials in 3MF core specification that materials carry basic attributes (name and display color), so they describe surface of the meshes and don't say anything about the interior of the object. **textures and other advanced materials are found in the 3MF Materials and Properties Extension [found here](http://3mf.io/wp-content/uploads/2015/04/3MFmaterialsSpec_1.0.1.pdf) ** So, what should I do? 
+```
+Back to 3MF, if you find a material attached to a triangle, that's surface information and we should ignore it.  If you find it at a volume level, set the Slic3r ModelVolume to the material (direct mapping).  If you find it at an object level, set it for each ModelVolume of that object
+```
 
 * Regarding the metadata of the model element, I am asking where to save those data in Slic3r::Model or we should ignore them if they are not saved by Slic3r.
+```
+ we could just ignore them, but in order to be not too lossy :-) you could add a metadata property to the Model object
+```
 
 * Regarding the printTicket I don't understand how we can make use of it if applicable. 
+```
+From what I understand, we can safely ignore it as it has nothing to do with Slic3r's job
+```
 
 * Regarding storing configuration in 3MF metadata element, How can I achieve that? as this needs to create an XML namespace as 3MF metadata name must be a one from a set of valid names.
+```
+From what you write you already have the answer.
+So, when writing our 3MF files, instead of writing <metadata name="layer_height" value="0.3" /> we'll write <slic3r:metadata name="layer_height" value="0.3" />
+the same when reading. You'll have to look for our <slic3r:metadata> custom tag
+But you should also read/write the <metadata> tag using the approach we said before (add it to Model and other classes in Slic3r)
+```
 
 * Regarding part number in object element, Is this needed to be saved in Slic3r?
-
+```
+interesting. so they are unique identifiers we should keep attached to objects.
+let's add a property to ModelObjects, and make sure you document they are used for the 3MF part numbers
+```
 
 ``` 
 I have a question here. 
@@ -230,8 +256,12 @@ Can I include another XML namespace specific to Slic3r and keep the same naming 
 I have a question here. I've found in the specification (in page 24) and I wonder if these lines will matter in reading/ writing 3MF formats in Slic3r : 
 If the items overlap, 3D manufacturing devices MUST use the Positive fill rule (described in section 4.1.1) to resolve the ambiguity. To avoid this, 3D manufacturing devices SHOULD NOT allow items to overlap when packing the build volume.
 
+Answer: it's good that you pointed that out, and I can confirm Slic3r adopts the Positive fill rule. so you don't need to do anything special for that
+
 Also I have found these lines that I didn't understand:
 A 3MF Document may include multiple objects to manufacture at the same time. The arrangement of these items in the build is considered a default; consumers MAY rearrange the items for manufacturing in order to better pack the build volume. Sometimes objects are arranged in the coordinate space so as to be manufactured in an interlocking fashion; producers of these objects SHOULD collect them as components, as 3D manufacturing devices MUST NOT transform components of an object relative to each other.
+
+Answer: the other note about objects to be manufactured at the same time means just that "an application or device reading the 3MF file can rearrange instances in the plater", which is exactly what we do :-)
 ```
 
 ```
