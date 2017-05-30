@@ -95,6 +95,8 @@ perl Build.PL
 perl Build.PL --gui
 ```
 
+If you want to have a simple exe file to run Slic3r from (instead of invoking perl), open a Powershell window and cd to `package/win` and run `& .\compile_wrapper.ps1 524`. This will put 3 exe files in the same directory; either copy these files to the root Slic3r directory and/or run `& .\package_win32.ps1` to make a zip file (similar to how our build server works). The former approach is fine if you aren't going to distribute Slic3r to machines that don't have slic3r-perl installed.
+
 # Starting Slic3r
 If you got the dependencies installed, now you could fire up the Slic3r with still in the command prompt by:
 ```
