@@ -26,6 +26,11 @@ Available operators:
 * `|` or `or` - logical OR
 * `!` or `not` - logical NOT (inversion)
 * `==` or `equals` - equality comparison. 
+* `!=` - inequality comparison. To use words, use a subexpression.
+* `<` - less than (valid for numbers only)
+* `<=` - less than or equal to (valid for numbers only)
+* `>` - greater than (valid for numbers only)
+* `>=` - greater than or equal to (valid for numbers only)
 
 To apply a single condition to multiple lines, repeat it once for each line.
 ````
