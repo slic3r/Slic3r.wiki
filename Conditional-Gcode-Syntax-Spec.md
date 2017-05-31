@@ -46,6 +46,11 @@ To apply a single condition to multiple lines, repeat it once for each line.
 {if layer_num == 10}{if temperature_1 != 210}M104 S210
 ````
 
+## Conventions
+* Numerical value of 0 is equivalent to logical `false`. Any nonzero value is considered to be logical `true`.
+    * `{if { 1 - 1 } }` would result in 0 and thus `false`.
+
+
 ## Comments
 
 
