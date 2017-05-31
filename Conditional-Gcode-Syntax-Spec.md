@@ -8,7 +8,6 @@ These features are planned for all custom G-Code fields.
 
 Conditional expressions has the following syntax:
 * {if _expression_} 
-* {if not _expression_} 
 
 _expression_ may take one of the following forms: 
 * VARIABLE OPERATOR CONSTANT
