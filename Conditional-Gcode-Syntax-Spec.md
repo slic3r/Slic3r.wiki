@@ -4,6 +4,8 @@ Contents on this page are proposed and may not be implemented.
 
 These features are planned for all custom G-Code fields. 
 
+Related Feature Request/Issue: https://github.com/alexrj/Slic3r/issues/3390
+
 # Conditional expressions
 
 Conditional expressions has the following syntax:
