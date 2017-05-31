@@ -2,6 +2,8 @@
 
 Contents on this page are proposed and may not be implemented.
 
+These features are planned for all custom G-Code fields. 
+
 # Conditional expressions
 
 Conditional expressions has the following syntax:
