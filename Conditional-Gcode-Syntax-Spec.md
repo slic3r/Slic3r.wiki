@@ -14,7 +14,7 @@ Conditional expressions has the following syntax:
 _expression_ may take one of the following forms: 
 * VARIABLE OPERATOR CONSTANT
 * VARIABLE OPERATOR CONSTANT
-* (_subexpression_) OPERATOR (_subexpression_) 
+* {_subexpression_} OPERATOR {_subexpression_}
 * OPERATOR _subexpression_
 
 _subexpression_ has the same forms as _expression_.
