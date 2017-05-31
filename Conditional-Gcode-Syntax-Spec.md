@@ -39,6 +39,10 @@ To apply a single condition to multiple lines, repeat it once for each line.
 {if layer_num == 10}{if temperature_1 != 210}M104 S210
 ````
 
+## Comments
+
+
+
 # Value expressions
 
 Any expression enclosed in two curly brackets, but not starting with `{if` is evaluated as an arithmetic expression: `{foo - bar}`.
@@ -51,5 +55,8 @@ Additional available operators:
 * `/` - Division
 * `*` - Multiplication
 
-
 Value expressions can be used in conditional expressions by nesting them: `{if {foo - bar} > 10}`.
+
+## Comments
+
+Should we also support modulo division and/or power syntax? I can see a couple use cases for modulo, but not for power - @jdlenox
