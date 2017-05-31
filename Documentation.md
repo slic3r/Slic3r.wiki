@@ -44,3 +44,4 @@
 
 ## Requirements (Design documents)
 * https://github.com/alexrj/Slic3r/wiki/Support:-Requirements
+* https://github.com/alexrj/Slic3r/wiki/Conditional-Gcode-Syntax-Spec
