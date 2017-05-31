@@ -17,6 +17,8 @@ _expression_ may take one of the following forms:
 
 _subexpression_ has the same forms as _expression_.
 
+If _subexpression_s exist, they are evaluated before any other operators.
+
 Available operators:
 * `&` or `and` - logical AND
 * `|` or `or` - logical OR
@@ -42,5 +44,12 @@ To apply a single condition to multiple lines, repeat it once for each line.
 Any expression enclosed in two curly brackets, but not starting with `{if` is evaluated as an arithmetic expression: `{foo - bar}`.
 If evaluation fails, the expression is silently left untouched.
 If any float variables are used, return value will have decimals. If string variables are mixed with numeric variables, they are parsed as floats if they have a dot, or integers otherwise.
+
+Additional available operators:
+* `+` - Addition
+* `-` - Subtraction
+* `/` - Division
+* `*` - Multiplication
+
 
 Value expressions can be used in conditional expressions by nesting them: `{if {foo - bar} > 10}`.
