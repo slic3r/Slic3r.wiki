@@ -59,4 +59,4 @@ Value expressions can be used in conditional expressions by nesting them: `{if {
 
 ## Comments
 
-Should we also support modulo division and/or power syntax? I can see a couple use cases for modulo, but not for power - @jdlenox
+Should we also support modulo division and/or power syntax? I can see a couple use cases for modulo, but not for power - @lordofhyphens
