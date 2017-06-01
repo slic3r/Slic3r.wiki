@@ -22,9 +22,10 @@ _subexpression_ has the same forms as _expression_.
 If _subexpression_s exist, they are evaluated before any other operators.
 
 Available operators:
-* `&` or `and` - logical AND
-* `|` or `or` - logical OR
+* `&&` or `and` - logical AND
+* `||` or `or` - logical OR
 * `!` or `not` - logical NOT (inversion)
+* `^` or `xor` - XOR (exclusive-OR)
 * `==` or `equals` - equality comparison. 
 * `!=` - inequality comparison. To use words, use a subexpression.
 * `<` - less than (valid for numbers only)
