@@ -97,6 +97,19 @@ perl Build.PL --gui
 
 If you want to have a simple exe file to run Slic3r from (instead of invoking perl), open a Powershell window and cd to `package/win` and run `& .\compile_wrapper.ps1 524`. This will put 3 exe files in the same directory; either copy these files to the root Slic3r directory and/or run `& .\package_win32.ps1` to make a zip file (similar to how our build server works). The former approach is fine if you aren't going to distribute Slic3r to machines that don't have slic3r-perl installed.
 
+## Compiling Slic3r (CLI Only, Limited) - No Perl
+
+1. Download CMake from https://cmake.org
+1. Ensure that CMake is in your PATH. 
+1. Make a new directory in Slic3r root dir called "build".
+1. Cd to that directory.
+1. Setup for cmake
+    * `cmake ../src -D Boost_INCLUDE_PATH=C:\dev\boost_1_63_0`
+    * CMake doesn't always pick the correct generators and paths. Add `-G "MingGW Makefiles"` if you are using Slic3r Perl GCC tools (or another MingGW install). `cmake --help` gives the list of available generators. 
+1. Run the makefile. 
+    * MinGW: `mingw32-make.exe`
+
+
 # Starting Slic3r
 If you got the dependencies installed, now you could fire up the Slic3r with still in the command prompt by:
 ```
