@@ -114,8 +114,7 @@ $ quit
 
 #### Via overlay:
 ```` bash
-layman -a axs
-emerge =media-gfx/Slic3r-9999
+echo "=media-gfx/slic3r-9999 **" >> /etc/portage/package.keywords/slic3r && emerge -av =media-gfx/slic3r-9999
 ````
 
 #### Building by Hand:
