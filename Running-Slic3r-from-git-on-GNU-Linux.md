@@ -112,7 +112,7 @@ $ quit
 
 ### Gentoo
 
-#### Via overlay:
+#### Via portage:
 ```` bash
 echo "=media-gfx/slic3r-9999 **" >> /etc/portage/package.keywords/slic3r && emerge -av =media-gfx/slic3r-9999
 ````
