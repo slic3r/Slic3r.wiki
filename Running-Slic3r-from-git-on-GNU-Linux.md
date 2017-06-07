@@ -20,6 +20,8 @@ If you want to add instructions or suggest edits to this document, please create
 ### G++ (C++ Compiler)
 Slic3r requires a C++ compiler that suppports most of the C++11 spec. For GCC, this means 4.9 or newer is required (this is a **hard** requirement). Clang 3.3 should also work (and is used on OSX).
 
+You should install gcc from your distribution's packages whenever able. 
+
 ### Perl
 Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22, 5.24: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl. See below for Perlbrew-specific instructions. Some distributions have brokens perls, so using perlbrew is always a good idea.
 
