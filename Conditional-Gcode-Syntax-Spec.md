@@ -13,7 +13,7 @@ Conditional expressions has the following syntax:
 
 _expression_ may take one of the following forms: 
 * VARIABLE OPERATOR CONSTANT
-* VARIABLE OPERATOR CONSTANT
+* CONSTANT OPERATOR VARIABLE
 * {_subexpression_} OPERATOR {_subexpression_}
 * OPERATOR _subexpression_
 
