@@ -45,7 +45,11 @@ Note: depending on your version of Debian, you may need to install `libwxgtk-med
 
 #### Debian 7 (Wheezy) or Ubuntu 14.04 or 12.02
 ```` bash
- $ sudo apt-get install -y git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev cpanminus liblocal-lib-perl
+ # For Ubuntu 14.04 gcc-4.9:
+ $ sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+ $ sudo apt-get update
+
+ $ sudo apt-get install -y gcc-4.9 git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev cpanminus liblocal-lib-perl
  $ sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
  $ sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-all-dev libtbb-dev
 ````
