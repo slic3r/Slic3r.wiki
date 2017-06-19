@@ -47,7 +47,7 @@ Note: depending on your version of Debian, you may need to install `libwxgtk-med
 ```` bash
  $ sudo apt-get install -y git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev cpanminus liblocal-lib-perl
  $ sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
- $ sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev
+ $ sudo apt-get install libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-all-dev
 ````
 
 ##### Ubuntu 12.02 Special Note
