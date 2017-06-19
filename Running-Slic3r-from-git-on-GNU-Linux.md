@@ -48,6 +48,7 @@ Note: depending on your version of Debian, you may need to install `libwxgtk-med
  # For Ubuntu 14.04 gcc-4.9:
  $ sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
  $ sudo apt-get update
+ $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
 
  $ sudo apt-get install -y gcc-4.9 git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev cpanminus liblocal-lib-perl
  $ sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
