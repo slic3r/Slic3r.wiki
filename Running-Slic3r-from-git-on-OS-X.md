@@ -30,7 +30,7 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     * OSX 10.7-10.11
         * Use this command line: `perlbrew install perl-5.24.1 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.24.1`
         * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
-        * Install cpanm: `perlbrew install-cpanm`
+* Install cpanm: `perlbrew install-cpanm`
 
 ### Build Boost
 * Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
