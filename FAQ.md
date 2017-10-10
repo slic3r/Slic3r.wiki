@@ -106,3 +106,5 @@ We recommend to use a proper calibration model for bridging.
 ### Q: Whenever fan turns on, nozzle gets cooler for a few seconds and extrusion is blocked. How can I handle this?
 
 You could turn the Max Fan Speed setting down in Slic3r, but the best solution is applying a fan duct so that airflow does not affect your nozzle. There's no (clean) way to handle this at the G-code level, and a physical fix is the proper way to go.
+
+### Q: How do you calculate infill-density? I mean, I can tell that 18% is more dense than 14% infill, but what makes it 18% and 14% and not say, 9% and 7% ? Is there a way to accurately estimate dimensions of unit entity in an infill pattern? Is there some other way to achieve the same?
