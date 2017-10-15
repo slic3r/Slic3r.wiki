@@ -104,7 +104,7 @@ $ curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ```` bash
 sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Module-Build perl-App-cpanminus perl-Moo \
-    perl-Math-PlanePath perl-Boost-Geometry-Utils \
+    perl-Math-PlanePath perl-Boost-Geometry-Utils perl-autodie \
     perl-Math-ConvexHull perl-Math-Geometry-Voronoi perl-parent \
     perl-Growl-GNTP perl-Class-XSAccessor perl-XML-SAX-ExpatXS \
     perl-Math-ConvexHull-MonotoneChain perl-ExtUtils-XSpp \
