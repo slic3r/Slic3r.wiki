@@ -33,6 +33,10 @@ Available operators:
 * `>` - greater than (valid for numbers only)
 * `>=` - greater than or equal to (valid for numbers only)
 
+Available keywords:
+* 'false'
+* 'true'
+
 To apply a single condition to multiple lines, repeat it once for each line.
 ````
 {if layer_num == 10}M104 S210
