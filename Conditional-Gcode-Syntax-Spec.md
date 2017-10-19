@@ -6,6 +6,8 @@ These features are planned for all custom G-Code fields.
 
 Related Feature Request/Issue: https://github.com/alexrj/Slic3r/issues/3390
 
+All Slic3r variables referenced must be known by PlaceholderParser (eg [])
+
 # Conditional expressions
 
 Conditional expressions has the following syntax:
@@ -39,8 +41,8 @@ Available keywords:
 
 To apply a single condition to multiple lines, repeat it once for each line.
 ````
-{if layer_num == 10}M104 S210
-{if layer_num == 10}M600
+{if [layer_num] == 10}M104 S210
+{if [layer_num] == 10}M600
 ````
 
 
