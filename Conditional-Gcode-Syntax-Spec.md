@@ -50,7 +50,7 @@ To apply a single condition to multiple lines, repeat it once for each line.
 * If a conditional expression fails to parse, it's silently left untouched.
 * Expressions may be chained for an implicit AND.
 ````
-{if layer_num == 10}{if temperature_1 != 210}M104 S210
+{if [layer_num] == 10}{if [temperature_1] != 210}M104 S210
 ````
 
 ## Conventions
