@@ -4,6 +4,8 @@ Contents on this page are proposed and may not be implemented.
 
 These features are planned for all custom G-Code fields. 
 
+The Slic3r Manual contains everything that has been implemented: http://manual.slic3r.org/advanced/conditional-gcode
+
 Related Feature Request/Issue: https://github.com/alexrj/Slic3r/issues/3390
 
 All Slic3r variables referenced must be known by PlaceholderParser (eg [])
