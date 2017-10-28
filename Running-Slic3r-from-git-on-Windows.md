@@ -10,7 +10,9 @@ Citrus Perl installs cleanly into a standalone folder and won't touch the Window
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 
-Because of a [known issue](https://github.com/alexrj/Slic3r/issues/3561) that is a combination of newer gcc versions, SJLJ exceptions, and Perl exceptions, use the following custom Strawberry Perl build that packages GCC 6.3.0 using SEH exceptions. If using 32-bit, then use regular Strawberry Perl instead. 
+Because of a [known issue](https://github.com/alexrj/Slic3r/issues/3561) that is a combination of newer gcc versions, SJLJ exceptions, and Perl exceptions, use the following custom Strawberry Perl 5.24 build that packages GCC 6.3.0 using SEH exceptions. If using 32-bit, then use regular Strawberry Perl instead. 
+
+Strawberry Perl 5.26 should be compatible (as it uses GCC7 and SEH exceptions).
 
 ## Slic3r Perl
 * Download [Slic3r Perl](https://bintray.com/lordofhyphens/Slic3r/download_file?file_path=slic3r-perl-5.24.1.4-64bit.msi).
