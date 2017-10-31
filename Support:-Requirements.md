@@ -30,6 +30,18 @@ Every statement with a bolded **shall** or **shall not** represent a testable re
 * Support material **shall not** be drawn when Z > 0 and there is no support material drawn Z - (support_layer_height) below. 
 ***
 
+## Naive algorithm for support placement (based on modifier meshes) 
+1. Model supports as meshes. Extend them 
+1. Slice mesh as same layer height(s) as model as a separate "model" into its own set of Layers. 
+    * Each layer of support should now correspond to another model in slice_z. 
+1. Search down from the top, layer by layer. 
+    1. Find a Layer that is at this Z in the support (contains Z is sufficient)
+    1. Check for intersection between two layer.
+    1. If no intersection, discard Support layer
+    1. If any intersection, mark this Layer and check the next layer down. 
+        * If Support is fully contained in the next layer down, discard above layer. 
+        * If Support is partially contained in the next layer down, take the intersection and mark it as a contact area.
+
 ## Commentary area
 **Please leave notes/commentary on the requirements written above here.**
 
