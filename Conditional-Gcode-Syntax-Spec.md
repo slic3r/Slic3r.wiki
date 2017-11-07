@@ -49,7 +49,7 @@ To apply a single condition to multiple lines, repeat it once for each line.
 
 
 * If a conditional expression evaluates to false, all the characters until the end of the line are removed.
-* If a conditional expression fails to parse, it's silently left untouched.
+* If a conditional expression fails to parse, it's left in place with the {} removed..
 * Expressions may be chained for an implicit AND.
 ````
 {if [layer_num] == 10}{if [temperature_1] != 210}M104 S210
@@ -62,12 +62,12 @@ To apply a single condition to multiple lines, repeat it once for each line.
 
 ## Comments
 
-
+Outside of an expression `{` and `}` may be escaped with a single `\`. 
 
 # Value expressions
 
 Any expression enclosed in two curly brackets, but not starting with `{if` is evaluated as an arithmetic expression: `{foo - bar}`.
-If evaluation fails, the expression is silently left untouched.
+If evaluation fails, the expression is silently left untouched with the enclosing `{}` removed.
 If any float variables are used, return value will have decimals. If string variables are mixed with numeric variables, they are parsed as floats if they have a dot, or integers otherwise.
 
 Additional available operators:
