@@ -138,6 +138,17 @@ emerge App-cpanminus
 ````
 
 ### Perlbrew
+Install perlbrew (do this once per system):
+```` bash
+$ wget -O - https://install.perlbrew.pl | bash
+$ perlbrew install perl5.26.1 -Dusethreads -Duselargefiles -Dcccdlflags=-fPIC -Doptimize=-O2 --as threaded-perl-5.26.1
+````
+Follow the instructions regarding `source` Perlbrew tells you.
+
+```` bash
+$ perlbrew switch threaded-perl-5.26.1
+
+Install cpanm for perlbrew:
 ```` bash
 $ perlbrew install-cpanm
 ````
