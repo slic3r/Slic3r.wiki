@@ -76,7 +76,7 @@ Same as above: if you insert explicit heating commands into your custom G-code S
 
 ## Calibration
 ### Q: How come my prints are not dimensionally accurate?
-A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
+A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration of Slic3r]] guide.
 
 ## Advanced topics
 
