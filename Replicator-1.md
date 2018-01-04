@@ -11,6 +11,7 @@ The workflow normally is
 
 4. Alternative to step #3 is edit Printer settings > output options 
 
+
 post processing scripts: /home/user/tools/gpx.sh
 output file name format: [input_filename_base].gcode
 
