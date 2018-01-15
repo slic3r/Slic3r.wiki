@@ -67,6 +67,10 @@ PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacos
 PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alexrj/wxPerl-osx10.12/tarball/master
 ````
 
+
+FYI, I had to add ```-D__ASSERT_MACROS_DEFINE_VERSIONS_WITHOUT_UNDERSCORES=1``` to CPPFLAGS to get wxWidgets to compile on High Sierra.  I also had to move /Applications/Xcode.app/Contents//Developer/Toolchains/XcodeDefault.xctoolchain/usr/include/c++/v1/stdlib.h to another name since it is strict on type for abs function.
+
+
 * Install the other dependencies with:
 ````
     perl Build.PL --gui
