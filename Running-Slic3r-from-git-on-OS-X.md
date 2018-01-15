@@ -68,7 +68,7 @@ PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.
 ````
 
 
-FYI, I had to add ```-D__ASSERT_MACROS_DEFINE_VERSIONS_WITHOUT_UNDERSCORES=1``` to CPPFLAGS to get wxWidgets to compile on High Sierra.  I also had to move /Applications/Xcode.app/Contents//Developer/Toolchains/XcodeDefault.xctoolchain/usr/include/c++/v1/stdlib.h to another name since it is strict on type for abs function.
+NOTE from High Sierra user: I had to add ```-D__ASSERT_MACROS_DEFINE_VERSIONS_WITHOUT_UNDERSCORES=1``` to CPPFLAGS to get wxWidgets to compile on High Sierra. 
 
 
 * Install the other dependencies with:
