@@ -40,15 +40,26 @@ Replace `slic3r.pl` with the full path to the Slic3r executable and `config.ini`
 Whenever you edit your Slic3r configuration from within Pronterface, remember to re-export it using the `Export Config...` from the `File` menu.
 
 ### How can I specify a custom filename format for output G-code files?
-You can specify a filename format by using any of the config options.  Just enclose them in square brackets, and Slic3r will replace them upon exporting. The additional `[input_filename]` and `[input_filename_base]` options will be replaced by the input file name (in the second case, the `.stl` extension will be stripped).
-More available variables include `[timestamp]`, `[year]`, `[month]`, `[day]`, `[hour]`, `[minute]`, `[second]`, `[version]`, `[scale]` (also as `[scale_0]`, `[scale_1]`…). When using the graphical interface, `[print_preset]`, `[filament_preset]`, `[printer_preset]` will be available too. Multi-value options can be called with indices, like `[nozzle_diameter_1]`.
+You can specify a filename format by using any of the config options.  Just enclose them in square brackets, and Slic3r will replace them upon exporting. The additional `[input_filename]` and `[input_filename_base]` options will be replaced by the input file name (in the second case, the `.stl` extension will be stripped). Multi-value options can be called with zero-based indices, like `[nozzle_diameter_1]`.
+More available variables include:
+* `[timestamp]`, `[year]`, `[month]`, `[day]`, `[hour]`, `[minute]`, `[second]`
+* `[version]`
+* `[scale]` (also as `[scale_0]`, `[scale_1]`…)
+* `[print_preset]`, `[filament_preset]`, `[printer_preset]` (when using the graphical interface)
+* `[first_layer_temperature_0]`, `[temperature_0]`
+* `[first_layer_bed_temperature]`, `[bed_temperature]`
+* `[perimeter_speed]`
+* `[fill_density]`
 
 The default format is `[input_filename_base].gcode`, meaning that if you slice a `foo.stl` file, the output will be saved to `foo.gcode`.
 
 See below for more complex examples:
 
     [input_filename_base]_h[layer_height]_p[perimeters]_s[solid_layers].gcode
+
     [input_filename]_center[print_center]_[layer_height]layers.gcode
+
+[More are documented on the Cartesio wiki](http://mauk.cc/mediawiki/index.php/Slic3r_placeholders).
 
 ### What placeholders can I use in custom G-code?
 
