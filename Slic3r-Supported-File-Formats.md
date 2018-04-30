@@ -4,8 +4,7 @@ Slic3r supports STL, OBJ, AMF formats. This document shows what each format carr
 ## STL
 * Slic3r fully supports STL binary and Ascii files.
 * STL doesn't support color, materials, metadata or other common CAD model attributes. Most of those attributes are not needed for 3D printing.
-* One of the biggest disadvantages in STL format that it doesn't contain a list of all the vertices indices as all vertices are defined in their facets. This problem appear became obvious when you are trying to find whether two facets are neighbors or not, all you can is to compare between vertices numerically which of course having rounding errors. 
-
+* One of the biggest disadvantages in STL format that it doesn't contain a list of all the vertices indices as all vertices are defined in their facets. This problem becomes obvious when you are trying to find whether two facets are neighbors or not: all you can is to compare vertices numerically which, of course, implies rounding errors. 
 
 ## OBJ
 * Slic3r supports OBJ file formats.
