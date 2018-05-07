@@ -6,7 +6,7 @@
    * Default values
 * https://github.com/alexrj/Slic3r/blob/master/slic3r.pl#L250
    * Usage instructions for CLI
-* https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/PresetEditor.pm
+* https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/GUI/PresetEditor.pm
    * GUI enable/disable routines
 * https://github.com/alexrj/Slic3r/blob/master/lib/Slic3r/Config.pm
    * Configuration validation processing
