@@ -88,7 +88,9 @@ Note: the custom perol package seems to not have cpanm. at then moment of execut
 
 
 # Building Slic3r
-* After getting the sources, you will have a slic3r folder created, inside this floder extract the content of prebuilt dependency archive, and then continue with next step. Dont try to build the GUI without this dependencies, it wont work
+* After getting the sources, you will have a slic3r folder created, inside this floder extract the content of prebuilt dependency using    [7Z Opener](https://www.microsoft.com/en-us/store/p/7z-opener/9nblgggz5h18).
+
+Continue with next step. Dont try to build the GUI without this dependencies, it wont work
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the build process to verify the dependence installed:
 ```
