@@ -88,7 +88,7 @@ Note: the custom perol package seems to not have cpanm. at then moment of execut
 
 
 # Building Slic3r
-* After getting the sources, you will have a slic3r folder created, inside this floder extract the content of prebuilt dependency using[7-Zip](https://www.7-zip.org)or[PeaZip](http://www.peazip.org).
+* After getting the sources, you will have a slic3r folder created, inside this floder extract the content of prebuilt dependency using[7-Zip](https://www.7-zip.org) or [PeaZip](http://www.peazip.org).
 
 Continue with next step. Dont try to build the GUI without this dependencies, it wont work
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
