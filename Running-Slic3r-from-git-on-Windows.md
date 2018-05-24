@@ -83,7 +83,8 @@ There are also several alternatives:
 ## Cloning the source
 Open a command prompt and move to the directory where you want to create a Slic3r working copy.
 Then issue this command: `git clone git://github.com/alexrj/Slic3r.git` or `git clone http://github.com/alexrj/Slic3r.git`
-It will create a `Slic3r` directory in the current position. Issue `git checkout stable` to switch to the stable branch (fewer changes).
+It will create a `Slic3r` directory in the current position. Issue `git checkout master` to get the latest source.
+
 Note: the custom perol package seems to not have cpanm. at then moment of executeing the `git clone git://github.com/alexrj/Slic3r.git` you will get a message about that, follow the instructions to install cpanminus and continue again
 
 
