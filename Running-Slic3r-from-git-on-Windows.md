@@ -377,3 +377,47 @@ wxWidgets - From Source
     * Extract or clone archive of wxwidgets 3.1.0 to `WXWIN`
     * `cd WXWIN\build\msw`
     * Run: `mingw32-make.exe -f .\makefile.gcc SHARED=1 UNICODE=1 BUILD=release`
+
+### Building with CMake and MS Visual Studio 2017 Community Edition
+
+Note: The CMake/cppgui build is incomplete. As of writing, support generation does not work and the GUI does not function. 
+
+#### CLI Build
+1. Download Visual Studio 2017 Community Edition
+1. Ensure that it is updated to 15.7.6 
+1. Build boost or download the binaries from [Sourceforge](https://sourceforge.net/projects/boost/files/boost-binaries/1.67.0/boost_1_67_0-msvc-14.1-64.exe/download) and put them into the correct path (as shown below)
+1. Update slic3r checkout
+1. mkdir build
+1. `cmake ../src -DBOOST_ROOT=C:\dev\boost_1_67_0 -DSLIC3R_BUILD_TESTS=OFF -DSLIC3R_STATIC=ON -DBOOST_LIBRARYDIR=C:\dev\boost_1_67_0\stage\lib -G"Visual Studio 15 2017 Win64"`
+    * if you downloaded the binary exe instead of building, replace `C:\dev\boost_1_67_0` with the path to where you put boost and and the librarydir to wherever the libraries (dlls and lib files) ended up.
+1. `cmake --build . -- /M:4`
+    * This builds slic3r and libslic3r using MSBuild and uses 4 cores. 
+1. You now have libslic3r built 
+
+Building Boost with MSVC 2017 
+----
+1. Download Boost 1.67.0 from boost.org
+1. Extract to C:\dev
+1. Copy/paste the following into a batch file `build_boost.bat`
+1. Run batch file.
+
+````
+rem Visual Studio 2017 -> set msvcver=msvc-14.1
+ 
+set msvcver=msvc-14.1
+ 
+rem Start building boost
+echo Building %boost_dir% with %cores% cores using toolset %msvcver%.
+ 
+cd %boost_dir%
+call bootstrap.bat
+ 
+rem Most libraries can be static libs
+b2 -j%cores% toolset=%msvcver% address-model=64 architecture=x86 link=static threading=multi runtime-link=static
+rem b2 -j%cores% toolset=%msvcver% address-model=32 architecture=x86 link=static threading=multi runtime-link=shared --build-type=minimal stage --stagedir=stage/win32
+b2 -j%cores% toolset=%msvcver% address-model=64 architecture=x86 link=shared threading=multi runtime-link=shared
+rem --build-type=minimal stage --stagedir=stage/x64 
+rem b2 -j%cores% toolset=%msvcver% address-model=32 architecture=x86 link=shared threading=multi runtime-link=shared --build-type=minimal stage --stagedir=stage/win32
+ 
+pause
+````
