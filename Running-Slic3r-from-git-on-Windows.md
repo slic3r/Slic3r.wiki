@@ -54,7 +54,8 @@ Now continue with the installing dependencies section.
 
 # Installing the dependencies
 ## Installing the Boost libraries
-# Slic3r is known to work with [Boost 1.63.0](https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.7z/download). Note: Dev version prior to 27/03/2017 worked ok with boost 1_59_0. If you have that installed, you need to erase the folder c:\dev\boost_1.59_0\ and then install and compile the new boost libraries, following the next instructions
+
+Slic3r is known to work with [Boost 1.63.0](https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.7z/download). Note: Dev version prior to 27/03/2017 worked ok with boost 1_59_0. If you have that installed, you need to erase the folder c:\dev\boost_1.59_0\ and then install and compile the new boost libraries, following the next instructions
 
 Download them from the Boost website. The official binaries won't work since they're compiled for MSVC. Extract the sources to C:\dev\boost_1_63_0. Run the following instructions from the Perl command prompt 
 ````
@@ -104,7 +105,7 @@ perl Build.PL --gui
 
 If you want to have a simple exe file to run Slic3r from (instead of invoking perl), open a Powershell window and cd to `package/win` and run `& .\compile_wrapper.ps1 524`. This will put 3 exe files in the same directory; either copy these files to the root Slic3r directory and/or run `& .\package_win32.ps1` to make a zip file (similar to how our build server works). The former approach is fine if you aren't going to distribute Slic3r to machines that don't have slic3r-perl installed.
 
-## Compiling Slic3r (CLI Only, Limited) - No Perl
+## Compiling Slic3r (CLI Only, Limited) - No Perl (MinGW)
 
 1. Download CMake from https://cmake.org
 1. Ensure that CMake is in your PATH. 
