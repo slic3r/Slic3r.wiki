@@ -1,3 +1,5 @@
+* [Building With CMake and VS 2017](https://github.com/slic3r/Slic3r/wiki/Running-Slic3r-from-git-on-Windows#building-with-cmake-and-ms-visual-studio-2017-community-edition)
+
 Slic3r in source code form could be run with Perl and its dependencies installed. It has been tested with CitrusPerl and StrawberryPerl.
 
 You need to get the source, install Perl, its dependencies to get Slic3r runs. The steps are outlined below.
