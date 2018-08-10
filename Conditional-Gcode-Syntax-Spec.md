@@ -1,10 +1,8 @@
-# - DRAFT - 
-
-Contents on this page are proposed and may not be implemented.
-
 These features are planned for all custom G-Code fields. 
 
 The Slic3r Manual contains everything that has been implemented: http://manual.slic3r.org/advanced/conditional-gcode
+
+__PRUSA3D FORK USES A DIFFERENT SYNTAX__
 
 Related Feature Request/Issue: https://github.com/alexrj/Slic3r/issues/3390
 
@@ -13,7 +11,7 @@ All Slic3r variables referenced must be known by PlaceholderParser (eg [])
 # Conditional expressions
 
 Conditional expressions has the following syntax:
-* {if _expression_} 
+* `{if _expression_} gcode line`
 
 _expression_ may take one of the following forms: 
 * VARIABLE OPERATOR CONSTANT
