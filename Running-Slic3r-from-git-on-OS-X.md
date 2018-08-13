@@ -1,6 +1,6 @@
 This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/) or the automated builds available from [dl.slic3r.org/dev](http://dl.slic3r.org/dev/).
 
-* [[Build Slic3r with C++ Toolchain|#build-slic3r-c]]
+* [[Build Slic3r with C++ Toolchain|Running-Slic3r-from-git-on-OS-X#build-slic3r-c]]
 
 ## Installing the necessary command line development tools
 There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID. The following instructions might be slightly outdated but you'll find instructions and tutorials on the web.
