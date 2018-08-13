@@ -1,4 +1,3 @@
-
 # Installing Slic3r
 ## Do NOT install with sudo! ##
 
@@ -8,7 +7,7 @@ This document is divided into sections.
 * [[Get Slic3r|Running-Slic3r-from-git-on-GNU-Linux#get-slic3r]]
 * [[Update Slic3r|Running-Slic3r-from-git-on-GNU-Linux#update-slic3r]]
 * [[Build Slic3r|Running-Slic3r-from-git-on-GNU-Linux#build-slic3r]]
-
+* [[Build Slic3r (C++ only workflow)|Running-Slic3r-from-git-on-GNU-Linux#build-slic3r-c]]
 
 
 Notes/instructions specific to a particlar Linux distribution are included as a subsection of the main section. So the prerequisite instructions for Ubuntu 16.04 are listed in the **Installing Prerequisites** section, under **Ubuntu 16.04**. If you do not see a section for your distribution of choice then use the general instructions (if available) or translate the information from one of the other distributions to your own. 
@@ -206,3 +205,27 @@ to set that flag and then try running `perl Build.PL` again. CppGuess usually on
 # Alternatives
 ## Debian 8 (Jessie)
 Use the fork https://github.com/lordofhyphens/Slic3r which is a patchset to produce a Debian package of current Slic3r.
+
+# Build Slic3r (C++)
+
+__Note:__ Slic3r's C++ side only supports CLI. While a GUI may be built, it is nonfunctional. 
+
+## Prerequisites
+
+
+* Slic3r's C++ toolpath requires CMake 3.8 or higher. 
+* Boost is still required.
+* The GUI code requires a C++14 compliant compiler (gcc-6 or clang 3.4)                                                                                                                        
+
+## Procedure 
+
+````
+mkdir build
+cd build
+cmake ../src 
+cmake --build . -- -j4 
+````
+
+There are several command switches that may be passed to cmake. 
+
+Use `cmake ../src -LH` in the build directory to display all of them.
