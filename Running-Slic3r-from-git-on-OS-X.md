@@ -119,3 +119,27 @@ An easy way to update only your locally installed modules is to parse the output
 * If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
 * If the build still fails, install the dependencies manually. This should fix issues with newer OS X versions.
 * Consider using perlbrew https://perlbrew.pl/
+
+# Build Slic3r (C++)
+
+__Note:__ Slic3r's C++ side only supports CLI. While a GUI may be built, it is nonfunctional. 
+
+## Prerequisites
+
+
+* Slic3r's C++ toolpath requires CMake 3.8 or higher. 
+* Boost is still required.
+* The GUI code requires a C++14 compliant compiler (gcc-6 or clang 3.4)                                                                                                                        
+
+## Procedure 
+
+````
+mkdir build
+cd build
+cmake ../src 
+cmake --build . -- -j4 
+````
+
+There are several command switches that may be passed to cmake. 
+
+Use `cmake ../src -LH` in the build directory to display all of them.
