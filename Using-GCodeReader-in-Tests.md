@@ -10,6 +10,10 @@ In general, however, it's usually better/easier to directly query the stages rig
 Usage
 ====
 
+The basic usage is to write a method that is expected to execute once for every line in the input gcode. State is maintained through passing external variables.
+
+(this method is passed as a lambda method here to support inlining the processing method directly in the test).
+
 Example
 ----
 From src/test/libslic3r/test_printgcode.cpp
