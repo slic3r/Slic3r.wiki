@@ -216,6 +216,7 @@ __Note:__ Slic3r's C++ side only supports CLI. While a GUI may be built, it is n
 * Slic3r's C++ toolpath requires CMake 3.8 or higher. 
 * Boost is still required.
 * The GUI code requires a C++14 compliant compiler (gcc-6 or clang 3.4)                                                                                                                        
+* You also need libcurl4-openssl-dev ( for the cmake configuration )
 
 ## Procedure 
 
