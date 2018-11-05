@@ -135,9 +135,11 @@ __Note:__ Slic3r's C++ side only supports CLI. While a GUI may be built, it is n
 ## Prerequisites
 
 
-* Slic3r's C++ toolpath requires CMake 3.8 or higher. 
+* Slic3r's C++ toolpath requires CMake 3.9 or higher. 
 * Boost is still required.
 * The GUI code requires a C++14 compliant compiler (gcc-6 or clang 3.4)                                                                                                                        
+
+On a recent macOS, just do `brew install cmake boost wxWidgets`.
 
 ## Procedure 
 
@@ -148,6 +150,10 @@ cmake ../src
 cmake --build . -- -j4 
 ````
 
-There are several command switches that may be passed to cmake. 
+There are several command switches that may be passed to cmake. For example, this build the (still incomplete) GUI:
 
-Use `cmake ../src -LH` in the build directory to display all of them.
+```
+cmake ../src -DEnable_GUI=1
+```
+
+Use `cmake ../src -LH` in the build directory to display all the available switches.
