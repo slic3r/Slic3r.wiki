@@ -35,19 +35,25 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
 * Install cpanm: `perlbrew install-cpanm`
 
 ### Build Boost
-* Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
-* Extract somewhere (e.g. in `~/boost_1_64_0`).
-    * `cd ~/boost_1_64_0`
-    * `./bootstrap.sh`
-    * `./b2 link=static runtime-link=static variant=release`
-* Wait.
+
+* The easiest way is to use Homebrew and xecute `brew install boost`
+
+* As an alternative you can build it manually:
+   * Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
+   * Extract somewhere (e.g. in `~/boost_1_64_0`).
+       * `cd ~/boost_1_64_0`
+       * `./bootstrap.sh`
+       * `./b2 link=static runtime-link=static variant=release`
+   * Wait.
+   * In the next step, you'll have to use `BOOST_DIR=~/boost_1_64_0`
 
 ### Building Slic3r
+
 * Run the following instructions:
 ````
-    git clone git://github.com/alexrj/Slic3r
+    git clone git://github.com/slic3r/Slic3r
     cd Slic3r
-    BOOST_DIR=~/boost_1_64_0 SLIC3R_STATIC=1 perl Build.PL
+    BOOST_DIR=/usr/local SLIC3R_STATIC=1 perl Build.PL
 ````
 
 * If you are on MacOS X Sierra, run these commands to install the OpenSSL headers ([not shipped](https://lists.apple.com/archives/macnetworkprog/2015/Jun/msg00025.html) with MacOS X anymore) and the patched wxWidgets modules:
@@ -62,11 +68,11 @@ rm -rf openssl-0.9.8zg*
 
 cpanm --local-lib local-lib -f LWP::Protocol::https
 
-curl -O https://gist.githubusercontent.com/alexrj/c2de82c05f6006b49c5029fc78bcaa87/raw/778dec2692408334ef2b87818bf977ac6f9fd8ee/patch-wxwidgets-noquicktime.diff
+curl -O https://gist.githubusercontent.com/alranel/c2de82c05f6006b49c5029fc78bcaa87/raw/778dec2692408334ef2b87818bf977ac6f9fd8ee/patch-wxwidgets-noquicktime.diff
 
 PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacosx-version-min=10.12" LDFLAGS="-mmacosx-version-min=10.12" cpanm --local-lib local-lib Alien::wxWidgets -v --reinstall --configure-args="--wxWidgets-build=1 --wxWidgets-extraflags=\"--with-macosx-version-min=10.12 --disable-qtkit --disable-mediactrl --disable-webkit --disable-webview\" --wxWidgets-userpatch=$(pwd)/patch-wxwidgets-noquicktime.diff"
 
-PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alexrj/wxPerl-osx10.12/tarball/master
+PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alranel/wxPerl-osx10.12/tarball/master
 ````
 
 
@@ -106,7 +112,7 @@ If you have homebrew installed, use `brew install boost --universal`. Otherwise 
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
 
-    git clone git://github.com/alexrj/Slic3r
+    git clone git://github.com/slic3r/Slic3r
     cd Slic3r
     sudo cpan local::lib
     perl Build.PL
