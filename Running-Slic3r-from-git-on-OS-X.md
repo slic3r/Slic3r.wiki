@@ -17,9 +17,13 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
+### Installing Perl (via homebrew)
+
+Just execute `brew install perl cpanminus` and you'll get an up-to-date additional perl installation, which is a good idea for avoiding touching the system one.
+
 ### Installing Perl (via Perlbrew)
 
-We recommend using perlbrew, which install a custom perl instance in your userland space, without touching the system perl which isn't generally a good idea.
+Another option is to use perlbrew, which install a custom perl instance in your userland space.
 
 * Install perlbrew: `curl -L https://install.perlbrew.pl | bash`
     * Copy the `source` statement given to you by perlbrew's output to your ~/.bash_profile
@@ -34,18 +38,21 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
         * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
 * Install cpanm: `perlbrew install-cpanm`
 
-### Build Boost
+### Install Boost (via homebrew)
 
-* The easiest way is to use Homebrew and xecute `brew install boost`
+The easiest way to get boost is to use Homebrew and execute `brew install boost`
 
-* As an alternative you can build it manually:
-   * Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
-   * Extract somewhere (e.g. in `~/boost_1_64_0`).
-       * `cd ~/boost_1_64_0`
-       * `./bootstrap.sh`
-       * `./b2 link=static runtime-link=static variant=release`
-   * Wait.
-   * In the next step, you'll have to use `BOOST_DIR=~/boost_1_64_0`
+### Install Boost (manual compilation)
+
+As an alternative you can build it manually:
+
+* Download the latest Boost (1_64?) from http://www.boost.org/users/download/ 
+* Extract somewhere (e.g. in `~/boost_1_64_0`).
+    * `cd ~/boost_1_64_0`
+    * `./bootstrap.sh`
+    * `./b2 link=static runtime-link=static variant=release`
+* Wait.
+* In the next step, you'll have to use `BOOST_DIR=~/boost_1_64_0`
 
 ### Building Slic3r
 
@@ -54,36 +61,10 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
     git clone git://github.com/slic3r/Slic3r
     cd Slic3r
     BOOST_DIR=/usr/local SLIC3R_STATIC=1 perl Build.PL
-````
-
-* If you are on MacOS X Sierra, run these commands to install the OpenSSL headers ([not shipped](https://lists.apple.com/archives/macnetworkprog/2015/Jun/msg00025.html) with MacOS X anymore) and the patched wxWidgets modules:
-```
-curl -O https://www.openssl.org/source/openssl-0.9.8zg.tar.gz
-tar -xvf openssl-0.9.8zg.tar.gz
-cd openssl-0.9.8zg
-make  # this will fail but it's fine, go on
-sudo cp -r include/openssl /usr/local/include/
-cd ..
-rm -rf openssl-0.9.8zg*
-
-cpanm --local-lib local-lib -f LWP::Protocol::https
-
-curl -O https://gist.githubusercontent.com/alranel/c2de82c05f6006b49c5029fc78bcaa87/raw/778dec2692408334ef2b87818bf977ac6f9fd8ee/patch-wxwidgets-noquicktime.diff
-
-PERL_USE_UNSAFE_INC=1 CXX="clang++ -mmacosx-version-min=10.12" CPPFLAGS="-mmacosx-version-min=10.12" LDFLAGS="-mmacosx-version-min=10.12" cpanm --local-lib local-lib Alien::wxWidgets -v --reinstall --configure-args="--wxWidgets-build=1 --wxWidgets-extraflags=\"--with-macosx-version-min=10.12 --disable-qtkit --disable-mediactrl --disable-webkit --disable-webview\" --wxWidgets-userpatch=$(pwd)/patch-wxwidgets-noquicktime.diff"
-
-PERL_USE_UNSAFE_INC=1 cpanm --local-lib local-lib --reinstall -v https://github.com/alranel/wxPerl-osx10.12/tarball/master
-````
-
-
-NOTE from High Sierra user: I had to add ```-D__ASSERT_MACROS_DEFINE_VERSIONS_WITHOUT_UNDERSCORES=1``` to CPPFLAGS to get wxWidgets to compile on High Sierra. 
-
-
-* Install the other dependencies with:
-````
     perl Build.PL --gui
 ````
-* Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
+
+* (Optional) Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
 
 # (Old instructions)
 
