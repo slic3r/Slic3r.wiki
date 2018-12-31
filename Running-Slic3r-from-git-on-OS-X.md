@@ -65,6 +65,20 @@ As an alternative you can build it manually:
 ````
 
 * (Optional) Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
+* Build instruction for Boost installed w MacPorts: 
+```
+SLIC3R_STATIC=1 BOOST_INCLUDEPATH=/opt/local/include BOOST_LIBRARYPATH=/opt/local/lib perl Build.PL
+```
+And a workaround, in case the (MacPorts) Boost dynamic libraries are not found in the link step:
+```
+vi xs/Build.PL
+...
+168     # Either static linking, or check_lib could not be used to find the boost libraries.$
+169     my $lib_prefix = 'libboost_';$
+170     #my $lib_ext = $Config{lib_ext};$
+171     my $lib_ext = '.dylib';$
+:wq
+```
 
 # (Old instructions)
 
