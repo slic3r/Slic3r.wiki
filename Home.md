@@ -8,7 +8,7 @@ Trying to get Slic3r running from GIT? Instructions for getting the dependencies
 * Prebuilt Win32 builds of Slic3r pull requests (other branches): https://dl.slic3r.org/dev/win/branches
     * These are considered highly experimental, please post any issues in the related pull request thread. 
 
-If you want to contribute to the Slic3r development, checkout the [[TODO]] page which lists tasks available for contributors.
+If you want to contribute to the Slic3r development, checkout the [contributing](https://github.com/slic3r/Slic3r/blob/master/.github/CONTRIBUTING.md) page.
 
 Other useful pages:
 * [[Code:-Adding-new-option-to-GUI-CLI|]] - What files need to be modified to add a new configuration option to the CLI/GUI.
