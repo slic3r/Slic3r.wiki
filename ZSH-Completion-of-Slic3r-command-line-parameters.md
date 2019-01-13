@@ -1,1 +1,1 @@
-redirect_from: "Slic3r/blob/master/utils/zsh/README.markdown"
+redirect_from: "slic3r/Slic3r/blob/master/utils/zsh/README.markdown"
