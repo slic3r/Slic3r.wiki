@@ -54,6 +54,11 @@ As an alternative you can build it manually:
 * Wait.
 * In the next step, you'll have to use `BOOST_DIR=~/boost_1_64_0`
 
+### wxWidgets
+
+Install with Homebrew
+`brew install wxwidgets`
+
 ### Building Slic3r
 
 * Run the following instructions:
