@@ -110,6 +110,12 @@ sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Text-Diff perl-Module-Build-WithXSpp /usr/bin/cpan
 ````
 
+#### Fedora 29 GUI
+In addition to the command line libraries, the GUI requires the following additional packages.
+````bash
+sudo dnf install freeglut-devel perl-Alien-wxWidgets libXmu-devel \
+    wxBase3-devel wxGTK3-devel
+`````
 ### Gentoo
 
 #### Via portage:
