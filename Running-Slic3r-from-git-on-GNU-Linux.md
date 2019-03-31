@@ -109,13 +109,6 @@ sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
     perl-Text-Diff perl-Module-Build-WithXSpp /usr/bin/cpan
 ````
-```` bash
-sudo cpan
-$ install App::cpanminus
-$ install PAR
-$ install PAR::Packer
-$ quit
-````
 
 ### Gentoo
 
