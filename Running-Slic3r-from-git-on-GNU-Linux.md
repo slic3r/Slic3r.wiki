@@ -159,13 +159,6 @@ $ git clone https://github.com/alexrj/Slic3r.git
 $ cd Slic3r
 $ git checkout -b origin/master 
 ````
-
-### Update Slic3r
-`cd` to the directory you cloned Slic3r to.
-````bash
-$ git pull
-````
-
 ### Build Slic3r
 ```` bash
 $ export LDLOADLIBS=-lstdc++
