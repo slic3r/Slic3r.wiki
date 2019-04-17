@@ -114,7 +114,7 @@ sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
 In addition to the command line libraries, the GUI requires the following additional packages.
 ````bash
 sudo dnf install freeglut-devel perl-Alien-wxWidgets libXmu-devel \
-    wxBase3-devel wxGTK3-devel
+    wxBase3-devel wxGTK3-devel perl-OpenGL
 `````
 ### Gentoo
 
