@@ -113,7 +113,7 @@ If you want to have a simple exe file to run Slic3r from (instead of invoking pe
 1. Cd to that directory.
 1. Setup for cmake
     * `cmake ../src -D Boost_INCLUDE_PATH=C:\dev\boost_1_63_0`
-    * CMake doesn't always pick the correct generators and paths. Add `-G "MingGW Makefiles"` if you are using Slic3r Perl GCC tools (or another MingGW install). `cmake --help` gives the list of available generators. 
+    * CMake doesn't always pick the correct generators and paths. Add `-G "MinGW Makefiles"` if you are using Slic3r Perl GCC tools (or another MingGW install). `cmake --help` gives the list of available generators. 
 1. Run the makefile. 
     * MinGW: `mingw32-make.exe`
 
