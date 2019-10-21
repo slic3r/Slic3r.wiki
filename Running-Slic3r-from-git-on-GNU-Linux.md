@@ -74,30 +74,16 @@ Install required packages
 zypper install git-core curl perl-Wx perl-App-cpanminus perl-ExtUtils-CppGuess perl-Moo perl-threads perl-Math-PlanePath perl-Class-Accessor perl-Parse-PMFile wxWidgets-ansi-devel libXmu-devel libXi-devel
 ````
 
-#### Fedora 17
-```` bash
-sudo yum install git curl gcc-c++ perl-Wx \
-    perl-Module-Build perl-App-cpanminus perl-Moo
-````
+### Fedora 29/30
 
-#### Fedora 18
-```` bash
-sudo yum install git curl gcc-c++ perl-Wx \
-    perl-Module-Build perl-App-cpanminus perl-Moo \
-    perl-Math-PlanePath perl-Boost-Geometry-Utils perl-Math-Clipper \
-    perl-Math-ConvexHull perl-Math-Geometry-Voronoi perl-parent \
-    perl-Growl-GNTP perl-Class-XSAccessor perl-XML-SAX-ExpatXS \
-    perl-Math-ConvexHull-MonotoneChain perl-ExtUtils-XSpp \
-    perl-ExtUtils-CppGuess perl-ExtUtils-Typemaps-Default \
-    perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
-    perl-Text-Diff perl-Module-Build-WithXSpp
-````
-```` bash
-$ curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
-````
+#### Install Package
+```
+sudo dnf install slic3r
+```
 
+#### Install From Source
 
-#### Fedora 24/25
+CLI Dependencies:
 ```` bash
 sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Module-Build perl-App-cpanminus perl-Moo \
@@ -110,12 +96,13 @@ sudo dnf install git curl gcc-c++ boost-devel perl-Wx \
     perl-Text-Diff perl-Module-Build-WithXSpp /usr/bin/cpan
 ````
 
-#### Fedora 29 GUI
+GUI Dependencies:
 In addition to the command line libraries, the GUI requires the following additional packages.
 ````bash
 sudo dnf install freeglut-devel perl-Alien-wxWidgets libXmu-devel \
     wxBase3-devel wxGTK3-devel perl-OpenGL
 `````
+
 ### Gentoo
 
 #### Via portage:
