@@ -424,3 +424,8 @@ rem b2 -j%cores% toolset=%msvcver% address-model=32 architecture=x86 link=shared
  
 pause
 ````
+
+Notes for Visual Studio 2019
+---
+
+CMake 3.16 is required to build as a VS2019 project
