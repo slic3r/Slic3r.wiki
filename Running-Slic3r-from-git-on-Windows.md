@@ -429,3 +429,17 @@ Notes for Visual Studio 2019
 ---
 
 CMake 3.16 is required to build as a VS2019 project
+
+Notes for wxWidgets and building Slic3r
+---
+
+First, build or download binaries for wxWidgets and install to a target directory.
+
+If you are building wxWidgets with Visual Studio generator from the command line, you need to specify `--config Release`
+at the build step (`cmake --build . --config Release`) to be able to use `cmake --install .`
+
+Then, include the following switches when building with CMake:
+````
+-DwxWidgets_LIB_DIR=/path/to/wxwidgets/lib/lib_type -DwxWidgets_ROOT_DIR=/path/to/wxwidgets
+````
+where `/path/to/wxwidgets` is where you installed wxWidgets (if building from source, this defaults to `C:\Program Files\wxWidgets`)
