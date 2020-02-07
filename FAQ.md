@@ -59,7 +59,7 @@ See below for more complex examples:
 
     [input_filename]_center[print_center]_[layer_height]layers.gcode
 
-[More are documented on the Cartesio wiki](http://mauk.cc/mediawiki/index.php/Slic3r_placeholders).
+[More were documented on the Cartesio wiki, now in new location](https://github.com/prusa3d/PrusaSlicer/wiki/Slic3r-placeholders-(a-copy-of-the-mauk.cc-page)).
 
 ### What placeholders can I use in custom G-code?
 
