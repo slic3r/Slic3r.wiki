@@ -61,7 +61,7 @@ Download them from the Boost website. The official binaries won't work since the
 ````
 cd C:\dev\boost_1_63_0
 bootstrap.bat gcc
-b2 toolset=gcc cxxflags="-std=c++11" link=static runtime-link=static variant=release threading=multi
+b2 toolset=gcc address-model=64 cxxflags="-std=c++11" link=static runtime-link=static variant=release threading=multi
 ````
 
 ## Getting the Perl module dependencies
