@@ -9,7 +9,7 @@ Make sure that the following steps are fulfilled *before* trying to tweak Slic3r
 - everything is _properly_ aligned.
 - everything is wired up correctly
 - steps/mm are set up correctly (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
-- If possible get an Infrared thermometer and measure hot accurately your hotend will heat up. It should not have much difference
+- If possible get an Infrared thermometer and measure how accurately your hotend will heat up. It should not have much difference
 - Same counts for the Heated Bed (if available) 
 - Make sure the bed is properly leveled and the nozzle height set up correctly (very important!) a good tutorial can be found [here](https://youtu.be/_BuuGswqWWE?list=PLTCCNNvHC8PDR_jQy609toqq8EAfhiOOL)
 - You have installed a Host Software and successfully connected your printer
