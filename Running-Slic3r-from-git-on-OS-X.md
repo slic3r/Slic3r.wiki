@@ -17,9 +17,16 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
-### Installing Perl (via homebrew)
+### Installing everything via homebrew
 
-Just execute `brew install perl cpanminus` and you'll get an up-to-date additional perl installation, which is a good idea for avoiding touching the system one.
+Homebrew is the preferred way on newer builds. It will pull down Command Line Tools for Xcode as well and otherwise cover everything you need.
+
+1. On Mojave, install [Homebrew](https://brew.sh/)
+2. Install dependencies for Slic3r.
+````
+brew install boost gcc wxwidgets perl cpanminus cmake
+````
+3. Continue on to [building Slic3r](https://github.com/slic3r/Slic3r/wiki/Running-Slic3r-from-git-on-OS-X#building-slic3r).
 
 ### Installing Perl (via Perlbrew)
 
@@ -38,10 +45,6 @@ PERLBREW_CONFIGURE_FLAGS='-de -Dccflags="-mmacosx-version-min=10.12 -fno-common 
         * Switch to the built perl: `perlbrew switch threaded-perl-5.24.1`
 * Install cpanm: `perlbrew install-cpanm`
 
-### Install Boost (via homebrew)
-
-The easiest way to get boost is to use Homebrew and execute `brew install boost`
-
 ### Install Boost (manual compilation)
 
 As an alternative you can build it manually:
@@ -54,11 +57,6 @@ As an alternative you can build it manually:
 * Wait.
 * In the next step, you'll have to use `BOOST_DIR=~/boost_1_64_0`
 
-### wxWidgets
-
-Install with Homebrew
-`brew install wxwidgets`
-
 ### Building Slic3r
 
 * Run the following instructions:
@@ -69,7 +67,9 @@ Install with Homebrew
     perl Build.PL --gui
 ````
 
+* Note: You may omit the reference to BOOST_DIR if everything was installed from Homebrew.
 * (Optional) Archive a copy of the local-lib directory to avoid having to rebuild Slic3r dependencies if the Slic3r directory gets deleted.
+* Note: You may need to run `perl Build.PL --gui` a couple times if the SSL module from cpan fails to install due to a timeout (see install logs).
 * Build instruction for Boost installed w MacPorts: 
 ```
 SLIC3R_STATIC=1 BOOST_INCLUDEPATH=/opt/local/include BOOST_LIBRARYPATH=/opt/local/lib perl Build.PL
