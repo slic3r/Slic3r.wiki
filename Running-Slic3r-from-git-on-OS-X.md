@@ -24,7 +24,7 @@ Homebrew is the preferred way on newer builds. It will pull down Command Line To
 1. On Mojave, install [Homebrew](https://brew.sh/)
 2. Install dependencies for Slic3r.
 ````
-brew install boost gcc wxwidgets perl cpanminus cmake
+brew install boost gcc wxwidgets perl cpanminus cmake wxmac@3.0
 ````
 3. Continue on to [building Slic3r](https://github.com/slic3r/Slic3r/wiki/Running-Slic3r-from-git-on-OS-X#building-slic3r).
 
