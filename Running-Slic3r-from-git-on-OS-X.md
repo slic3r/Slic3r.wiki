@@ -103,7 +103,7 @@ Your build may fail in the last step (building GUI) on El Capitan with message s
 
 That means you should install wxMac first by running:
 
-    brew install wxmac
+    brew install wxmac@3.0
 
 ## Installing the Boost libraries
 
