@@ -170,7 +170,7 @@ Mark it as executable with `chmod +x slic3r`
 If you want to start the GUI, use:
 
 ```` bash
-slic3r --gui
+$ slic3r --gui
 ````
 
 If you'd rather start the GUI by default, the procedure is the same, except you need to add the --gui flag in the slic3r script:
