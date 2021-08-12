@@ -162,9 +162,24 @@ $ perl Build.PL --gui
 Create a file in your favorite text editor, call it `slic3r` and paste the following into it:
 ```` bash
 #!/bin/sh
-perl ./slic3r.pl $*
+(i=$# ; while [ $i -gt 0 ] ; do echo $1 ; shift ; i=$(expr $i - 1) ; done) | xargs -d '\n' perl ./slic3r.pl
+
 ````
 Mark it as executable with `chmod +x slic3r`
+
+If you want to start the GUI, use:
+
+```` bash
+slic3r --gui
+````
+
+If you'd rather start the GUI by default, the procedure is the same, except you need to add the --gui flag in the slic3r script:
+```` bash
+#!/bin/sh
+(i=$# ; while [ $i -gt 0 ] ; do echo $1 ; shift ; i=$(expr $i - 1) ; done) | xargs -d '\n' perl ./slic3r.pl --gui
+
+````
+Mark it as executable as well with `chmod +x slic3r`
 
 #### Perlbrew
 ```` bash
