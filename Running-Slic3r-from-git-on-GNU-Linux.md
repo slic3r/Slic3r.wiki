@@ -152,6 +152,14 @@ $ git clone https://github.com/alexrj/Slic3r.git
 $ cd Slic3r
 $ git checkout -b origin/master 
 ````
+### Install wxPerl
+
+Since the last official release of wxPerl does not compile correctly, we'll install a patched one:
+
+```` bash
+$ cpanm --local-lib local-lib git://github.com/alranel/wxPerl-0.9924.git@Experimental-Dev
+````
+
 ### Build Slic3r
 ```` bash
 $ export LDLOADLIBS=-lstdc++
